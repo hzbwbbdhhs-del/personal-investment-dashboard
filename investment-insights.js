@@ -18,11 +18,15 @@
       const timeout=setTimeout(()=>finish(true),12000);
       script.onload=()=>finish(false);script.onerror=()=>finish(true);
       document.head.appendChild(script);
-    }).finally(()=>{researchReload=null;renderResearch();});
+    }).finally(()=>{researchReload=null;render();});
     return researchReload;
   }
   function currentRows() {
     return holdings.map(row=>({...row,amount:state.basis==='snapshot'?row.value:valuationFor(row).value}));
+  }
+  function holdingsSyncGap() {
+    const gap=window.investmentResearch?.dailyBrief?.basis?.holdingsSync;
+    return gap?.status==='pending'&&gap.websiteVersion===window.portfolioSnapshot?.['版本']?gap:null;
   }
   function groupOf(summary,key){return summary.groups.find(g=>g.id===key);}
   function sourceLinks(ids){return ids.map(id=>{const s=window.investmentResearch.sources.find(s=>s.id===id);return s?link(s.url,s.organization):'';}).join(' · ');}
@@ -39,17 +43,28 @@
     return {label:'核对投资范围',reason:'这部分不属于普通纳指100或标普500，需按各自市场与策略看待。',condition:'先查基金投资范围及最新报告，不把它自动归入美股或A股。'};
   }
   function renderPositions() {
+    if(holdingsSyncGap()) {
+      el('insightPositionCount').textContent='持仓同步后恢复逐只分析';
+      el('insightShowAll').hidden=true;
+      el('insightShowAll').style.display='none';
+      el('insightPositions').innerHTML='<tr><td colspan="3">已有更新的持仓台账，旧金额、占比和逐只建议暂停展示。请先看上方按最新记录核读的简报。</td></tr>';
+      return;
+    }
     const summary=state.summary;if(!summary)return;
     const rows=summary.aggregate.filter(r=>(state.filter==='all'||r.group===state.filter)&&(r.name+r.code).toLowerCase().includes(state.query));
     const visible=state.showAll?rows:rows.slice(0,12);
     el('insightPositionCount').textContent=`显示${visible.length} / 匹配${rows.length}个代码 · 同代码跨渠道合并`;
-    el('insightShowAll').hidden=rows.length<=12;el('insightShowAll').textContent=state.showAll?'收起至前12只':`显示全部${rows.length}只`;
+    el('insightShowAll').hidden=rows.length<=12;el('insightShowAll').style.display=rows.length<=12?'none':'';el('insightShowAll').textContent=state.showAll?'收起至前12只':`显示全部${rows.length}只`;
     el('insightPositions').innerHTML=rows.length?visible.map(row=>{
       const d=diagnostic(row);
       return `<tr><td><strong>${esc(row.name)}</strong><small>${esc(row.code||'代码待补')} · ${esc(row.channels.join(' / '))}</small></td><td><strong>${money(row.amount)}</strong><small>占组合 ${pct(row.share)}</small></td><td><span class="insight-tag">${d.label}</span><p>${d.reason}</p><small>${d.condition}</small></td></tr>`;
     }).join(''):'<tr><td colspan="3">没有符合条件的持仓。</td></tr>';
   }
   function renderScenario() {
+    if(holdingsSyncGap()) {
+      el('insightScenarioResult').innerHTML='<p>暂不测算：最新持仓与在途交易尚未同步，使用旧份额会误算可承受损失。</p>';
+      return;
+    }
     if(!state.summary)return;
     const equity=Number(el('insightEquityShock').value),bond=Number(el('insightBondShock').value);
     el('insightEquityOutput').value=`${equity}%`;el('insightBondOutput').value=`${bond}%`;
@@ -102,6 +117,20 @@
   }
   function render() {
     if(!el('section-insights'))return;
+    const gap=holdingsSyncGap();
+    for(const id of ['insightBasis','insightSearch','insightGroup','insightEquityShock','insightBondShock','insightResetScenario'])el(id).disabled=Boolean(gap);
+    if(gap) {
+      state.summary=null;
+      el('insightBasisNote').textContent=gap.message;
+      el('insightDataHealth').textContent=`${gap.latestDate}台账已核读 · 网站持仓待同步`;
+      el('insightDataHealth').className='insight-health attention';
+      el('insightMetrics').innerHTML='';
+      el('insightPriorities').innerHTML='<p>先核对最新持仓及卖出在途，再恢复组合比例、逐只建议和压力测算。本次简报已按更新的台账评估；未自动修改持仓或现金。</p>';
+      el('insightAllocation').innerHTML='';
+      el('insightAllocationNote').textContent='支付宝与直销的观察日期不同，当前不展示合并的最新资产比例。';
+      renderPositions();renderScenario();renderResearch();renderMarket();
+      return;
+    }
     const s=core.summarize(currentRows());state.summary=s;
     const bond=groupOf(s,'bond'),ndx=groupOf(s,'ndx'),spx=groupOf(s,'spx'),active=groupOf(s,'active');
     const staleNav=holdings.filter(row=>!row.valuationBlocked&&dashboardCore.fundState(fundData[row.code],fundSnapshot).level!=='ok').length;
