@@ -1,7 +1,7 @@
 // Daily reviewed source summaries. Observation, publication and review dates are distinct.
 window.investmentResearch = {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-03",
   "schedule": {
     "time": "08:00",
     "timezone": "Asia/Shanghai",
@@ -11,49 +11,53 @@ window.investmentResearch = {
     {
       "id": "blackrock",
       "organization": "贝莱德投资研究院",
-      "author": "贝莱德投资研究院团队 · 本期视频 Ehsan Khoman",
-      "date": "2026-11-23",
-      "reviewAfter": "2026-11-30",
-      "horizon": "2027年通胀与利率情景，非即时交易信号",
-      "title": "通胀缓解仍有条件，偏好中短期美债",
-      "view": "贝莱德预计能源冲击减弱有助2027年通胀降温，但核心服务价格仍有压力；预计12月和2027年上半年各加息25个基点，少于其描述的市场预期，偏好中短期美债。",
-      "relevance": "为你的债券久期选择提供一种参考，但美元债不能直接替代人民币流动性。纳指与主动科技仍需面对利率及盈利不确定性。",
-      "limit": "历史机构预测，非已确定政策。当前滚动链接已替换为展望预告，23日旧文PDF未能取得；本卡保留此前核读内容，不把预告当2027年展望全文。",
-      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+      "author": "Jean Boivin、Wei Li、Vivek Paul、Rick Rieder等",
+      "date": "2026-12-01",
+      "reviewAfter": "2026-12-09",
+      "horizon": "2027年框架及未来6–12个月战术观点，非即时交易信号",
+      "title": "AI机会转向应用，收入与流动性同样重要",
+      "view": "贝莱德2027展望看好AI应用扩散带来的美股机会，但强调最终需求与投资回报仍不确定；未来6–12个月偏好中短期美债，并提醒不同资产可能共享AI风险。",
+      "relevance": "你的纳指和主动科技应合并检查共同暴露；基金数量多不等于分散。美元债观点只作久期参考，不能直接替代人民币用款安排。",
+      "limit": "机构情景而非收益保证。AI应用扩散与资本开支放缓可能对增长产生不同影响；观点不构成追涨、清仓或新增加仓指令。",
+      "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
       "themes": [
-        "利率",
+        "AI",
+        "分散",
         "债券",
-        "通胀"
+        "流动性"
       ],
-      "reviewedAt": "2026-11-30",
-      "reviewedAtTime": "2026-11-30T00:30:04.581Z",
-      "checkStatus": "source_changed",
-      "reviewedUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-      "reviewNote": "12月1日检查时滚动页已变为11月30日的2027展望发布预告；旧文PDF入口返回HTML，未成功重读23日全文，保留11月30日核读日期和原适用期限。",
-      "publicationEvidence": "官方正文视频标记Weekly video_20261123，官方关联PDF标题日期为November 23, 2026。",
-      "checkedAt": "2026-12-01T00:25:18.640Z"
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
+      "checkStatus": "success",
+      "reviewedUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+      "reviewNote": "实际核读2027展望正文、债券与组合广度章节，替换旧周评；旧文归档，未改其原核读日。",
+      "publicationEvidence": "官方HTML publicationDate=1796083200000，对应2026-12-01 UTC；正文标注December 2026。",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     },
     {
       "id": "jpm",
       "organization": "摩根资产管理",
-      "author": "Gabriela Santos、Tai Hui",
-      "date": "2026-11-22",
-      "reviewAfter": "2026-11-30",
-      "horizon": "中期AI投资周期，非每日涨跌预测",
-      "title": "AI投入仍有支撑，关注现金流与变现能力",
-      "view": "摩根资管认为AI资本开支短期仍有支撑，但融资成本和投资回报会影响后续速度；应关注盈利、自由现金流与实际应用，而不只追逐基础设施投资热度，并考虑科技以外的分散。",
-      "relevance": "你的纳指与主动科技QDII可能持有相近公司。降低A股暴露后，仍需检查行业重叠和估值；长期被动定投与主动选股观点应分开管理。",
-      "limit": "机构判断并不保证AI盈利兑现或短期止跌。文章对其他地区的积极看法不代表应追逐近期强势市场；基金数量增加也不等于分散。",
-      "url": "https://am.jpmorgan.com/wr/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/where-to-invest-in-stocks-amidst-ai-selloff/",
+      "author": "Tai Hui（许长泰）",
+      "date": "2026-11-30",
+      "reviewAfter": "2026-12-07",
+      "horizon": "2026年11月复盘及2027年配置框架",
+      "title": "分散与收益纪律，债券对冲有条件",
+      "view": "摩根资管强调拓宽科技以外的收益来源，并认为若AI资本开支放缓同时压低股价与美债收益率，优质国债可能缓冲波动；也承认股债负相关并非一直可靠。",
+      "relevance": "支持检查纳指、普通标普与主动科技的共同风险；不能把基金名称或地域差异直接当成分散，更不能因其他市场近期表现较好就追涨。",
+      "limit": "这是机构条件判断；通胀冲击仍可能使股债同跌。没有将文中的政策预期、地域预测或月度指数数值直接当作本站实时事实。",
+      "url": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/",
       "themes": [
         "科技",
         "现金流",
         "分散"
       ],
-      "reviewedAt": "2026-12-01",
-      "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
       "checkStatus": "success",
-      "reviewNote": "重读仍为11月22日原文，保留已到期状态，现金流和分散框架不等于今日行情判断。"
+      "reviewNote": "实际核读11月30日新月评；保留股债对冲的条件和不可靠时期，原22日文章归档。",
+      "reviewedUrl": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/",
+      "publicationEvidence": "原文Published: 30/11/2026。",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     },
     {
       "id": "vanguard",
@@ -71,10 +75,11 @@ window.investmentResearch = {
         "科技",
         "主动基金"
       ],
-      "reviewedAt": "2026-12-01",
-      "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
       "checkStatus": "success",
-      "reviewNote": "重读10月21日正文，费用与主动管理的条件仍是长期方法，发布日期不变。"
+      "reviewNote": "实际重读10月21日正文，保留合理费用与主动管理未必产生超额收益的条件。",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     },
     {
       "id": "harvest",
@@ -114,10 +119,11 @@ window.investmentResearch = {
         "科技",
         "分散"
       ],
-      "reviewedAt": "2026-12-01",
-      "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
       "checkStatus": "success",
-      "reviewNote": "重读11月27日美国市场、经济段落及表格；周报不能代替30日收盘，个股与其他地区消息不作独立事实。"
+      "reviewNote": "实际重读11月27日美国市场及宏观段落、周度表格；仅用作历史背景。",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     },
     {
       "id": "barclays",
@@ -158,10 +164,11 @@ window.investmentResearch = {
         "波动率",
         "分散"
       ],
-      "reviewNote": "重读11月30日新一期全文，分析上一周VIX下降与保护需求；不采用未独立核实的政策概率作事实。",
-      "reviewedAt": "2026-12-01",
-      "reviewedAtTime": "2026-12-01T00:25:18.640Z",
-      "checkStatus": "success"
+      "reviewNote": "实际重读11月30日全文，观点针对上一周保护需求及波动结构，不扩展为12月2日判断。",
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
+      "checkStatus": "success",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     },
     {
       "id": "jpm-private-bank",
@@ -187,24 +194,25 @@ window.investmentResearch = {
     {
       "id": "schwab",
       "organization": "嘉信理财 Schwab",
-      "author": "Nathan Peterson；引述 Alexandra Semenova",
-      "date": "2026-11-30",
-      "reviewAfter": "2026-12-02",
-      "title": "反弹延续，AI仍需兑现投资回报",
-      "horizon": "11月30日盘中背景；本周数据日程另以官方日历核对",
-      "view": "嘉信11月30日盘中评论观察到反弹动能，并提醒本周就业数据和科技公司消息密集；Alexandra Semenova认为AI投资进入更需要证明回报的阶段。",
-      "relevance": "可为纳指和主动科技的共同风险提供背景，但盘中情绪不能直接推导你的QDII净值或短线买卖时点。",
-      "limit": "核读盘中市场及风险段落，不将盘中价格当收盘；个股合并、人物与监管消息未独立核实，不用于交易建议。短期评论于12月2日复核。",
+      "author": "Joe Mazzola",
+      "date": "2026-12-02",
+      "reviewAfter": "2026-12-04",
+      "title": "科技与大盘分化，关注盈利兑现",
+      "horizon": "12月2日盘中评论，不代替收盘及基金净值",
+      "view": "嘉信12月2日盘中观察到芯片和AI基础设施板块转弱、其他板块较稳，提示投资者关注企业展望和AI相关业务能否兑现收入。",
+      "relevance": "纳指与广泛市场可能分化；主动科技也可能与纳指同步，不能直接用标普单日表现估算你的组合收益。",
+      "limit": "仅核读盘中市场、盈利展望与波动段落；不采用未独立核实的人物、并购、听证细节解释涨跌，也不把盘中报价当收盘。",
       "url": "https://www.schwab.com/learn/story/todays-options-market-update",
       "themes": [
         "科技",
         "波动率",
         "纪律"
       ],
-      "reviewNote": "重读11月30日盘中市场与风险段落，保留盘中口径；本周日程另核读BLS，未把盘中行情改称收盘。",
-      "reviewedAt": "2026-12-01",
-      "reviewedAtTime": "2026-12-01T00:25:18.640Z",
-      "checkStatus": "success"
+      "reviewNote": "实际核读12月2日盘中评论及波动段落；新作者、发布日期独立记录。",
+      "reviewedAt": "2026-12-03",
+      "reviewedAtTime": "2026-12-03T00:11:32.901Z",
+      "checkStatus": "success",
+      "checkedAt": "2026-12-03T00:11:32.901Z"
     }
   ],
   "methods": [
@@ -214,34 +222,34 @@ window.investmentResearch = {
       "note": "SEC投资者教育资料；不提供中国QDII购买排行榜。"
     }
   ],
-  "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+  "reviewedAtTime": "2026-12-03T00:11:32.901Z",
   "reviewStatus": "partial",
   "dailyBrief": {
-    "date": "2026-12-01",
-    "reviewedAt": "2026-12-01T00:25:18.640Z",
-    "title": "月初先核到账与风险重叠，反弹不改变定投纪律",
-    "summary": "12月1日已复核。美股补充日线更新至11月30日，纳指参考回撤约13.32%；最新账户观察仍为11月28日，旧持仓同步提示保留。今晚关注美国职位空缺，周五关注就业报告，尚未公布的数据不提前填入。",
+    "date": "2026-12-03",
+    "reviewedAt": "2026-12-03T00:11:32.901Z",
+    "title": "反弹后仍看风险重叠，额度以公告核实为准",
+    "summary": "12月3日复核：美股补充日线至12月2日，纳指参考回撤约12.35%，仍在原区间。已核读贝莱德2027展望及摩根资管新月评。额度自动源有19项未核实，另有2只原有基金缺失；最新账户观察仍为11月28日。",
     "points": [
       {
-        "title": "两笔预计到账日已到附近，先看实际确认",
-        "fact": "11月28日台账有7笔在途卖出：易方达供给改革472.10份预计11月30日24点前到账，华夏移动互联2,210.50份预计12月1日24点前到账。本次未取得新的到账回单。28日基金及黄金377,630.36元、余额宝53,559.16元，合计431,189.52元；预计到账16,900.78元、待确认买入320元不额外相加。",
-        "inference": "平台预计日期不证明已到账，也不能据缺少新回单断言逾期。网站仍为10月28日持仓，不能用旧比例或两个不同时间总额的差额计算当前亏损。",
-        "action": "保持交易与现金记录原样；以到账回单分别核对份额减少、成交净额和现金到账。当前暂停旧仓位金额建议及压力测算。",
+        "title": "先确认到账，不把预计赎回款算成现金",
+        "fact": "11月28日台账记载56项基金及黄金377,630.36元、余额宝53,559.16元，合计431,189.52元；7笔卖出当时在途。易方达供给改革、华夏移动互联的预计到账日分别为11月30日、12月1日，本次没有取得更新回单。",
+        "inference": "预计日期已过，不证明已到账，也不证明逾期。16,900.78元预计回款及320元待确认买入不应额外相加；台账与网站10月28日基准仍未同步，两个日期总额的差不是投资亏损。",
+        "action": "保持原交易与现金记录，待回单逐笔核对确认净额和到账。旧仓位比例、精确金额建议及压力测算继续暂停；本页只按最新确认台账讨论方向。",
         "sources": [
           {
-            "title": "网站旧持仓基准",
-            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/37911a0e5d7e7540579b12830b4e54251c31d402/portfolio-data.js"
+            "title": "网站持仓基准",
+            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/6f0b813a92ce6e7140ba38e09c9098fa39f54455/portfolio-data.js"
           }
         ]
       },
       {
-        "title": "纳指继续修复，期权保护需求仍值得留意",
-        "fact": "11月30日纳指100收27,065.43，较27日涨1.27%；标普500收7,344.73，涨0.65%。纳指较存档参考高点31,224.69回撤13.32%，仍在10%–15%区间。VIX为21.96（30日Yahoo单源），VXN仍为27日33.34；CBOE官方VIX日线尚只到27日。",
-        "inference": "CBOE30日分析上周VIX回落，认为保护需求结构变化有限、期权尚未明显追涨。价格反弹与实际波动仍高可以同时成立，这不是反弹将失败的预测。",
-        "action": "纳指和普通标普继续按可承受波动的预算定投；不把新反弹、VIX下降或额度开放当额外加仓指令。QDII净值还受汇率、费用与估值日影响。",
+        "title": "纳指小幅回落，波动降温并非没有风险",
+        "fact": "12月2日Yahoo日线：纳指100为27,367.55（官网27,367.56，差不足0.01点），较前一日跌0.57%；标普500为7,401.26，跌0.04%；VIX为18.38。纳指较存档31,224.69参考高点回撤12.35%。VXN最新仍是12月1日27.26。",
+        "inference": "CBOE11月30日的研究认为上一周保护需求未随VIX同幅减少；该分析不能直接代表2日仓位。一天回落和波动率下降都不能决定后续方向。",
+        "action": "纳指与普通标普按预算和可承受波动维持定投纪律，避免为追回历史利润临时放大金额。指数收盘也不等于QDII当天收益，还需对齐汇率、费用和净值日。",
         "sources": [
           {
-            "title": "Nasdaq官方末值",
+            "title": "Nasdaq末值",
             "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
           },
           {
@@ -263,33 +271,41 @@ window.investmentResearch = {
         ]
       },
       {
-        "title": "减少A股与控制科技重叠，是两件事",
-        "fact": "28日支付宝台账中兴全稳泰债券A199,880.06元，约占该平台基金及黄金金额52.93%；广发中债7–10年国开债指数A40,191.04元。此口径不含余额宝或直销，没有实时A股穿透比例。嘉信30日盘中评论仍关注AI回报兑现，先锋10月21日指出合理成本下主动管理可能受益。",
-        "inference": "本站推断：减少不合意的A股暴露符合你的地域偏好，但把主动科技转到纳指未必降低科技集中度；也不能单凭过去数月涨跌判定所有主动管理无效。",
-        "action": "优先核对基金持仓报告、行业重叠、总费用和长期跟踪差异，再决定新资金去向。近期要用的钱应结合赎回到账和久期安排，不为弥补已发生回撤提高风险。",
+        "title": "看好AI应用，与减少科技重叠可以同时成立",
+        "fact": "贝莱德12月1日2027展望偏好AI应用扩散带来的美股机会，同时承认最终需求与回报未知。摩根资管11月30日强调分散与收入；先锋10月21日认为合理成本的主动管理有机会，但超额收益并无保证。",
+        "inference": "本站推断：减少你不愿承担的A股暴露是地域选择；把主动科技全部转成纳指，未必降低科技风险。普通标普也与纳指存在重叠，大成等权标普不能当普通市值加权标普替代。",
+        "action": "先核对最新季报的地域、行业和重仓重叠，再比较管理费、托管费、销售服务费、申赎费用与长期跟踪差异。以新增定投逐步调整，不仅凭最近涨跌决定清仓或追涨。",
         "sources": [
           {
-            "title": "嘉信理财 Schwab原文",
-            "url": "https://www.schwab.com/learn/story/todays-options-market-update"
+            "title": "贝莱德投资研究院原文",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook"
+          },
+          {
+            "title": "摩根资产管理原文",
+            "url": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/"
           },
           {
             "title": "先锋领航 Vanguard原文",
             "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/navigating-the-ai-hype-cycle-a-case-for-active.html"
-          },
-          {
-            "title": "摩根资产管理原文",
-            "url": "https://am.jpmorgan.com/wr/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/where-to-invest-in-stocks-amidst-ai-selloff/"
           }
         ]
       },
       {
-        "title": "今晚看职位空缺，周五看就业；结果仍待公布",
-        "fact": "BLS官方日历：北京时间12月1日23:00公布美国10月职位空缺，12月4日21:30公布11月就业报告。已发布的BEA25日数据仍为10月PCE总体同比3.8%、核心3.3%，三季度GDP环比折年4.3%；本次未发现这些报告的新版本。",
-        "inference": "增长较强、通胀压力和单月实际消费趋平可以并存。贝莱德滚动页已换为2027展望预告，尚未取得新展望正文；不能拿预告更新旧的利率预测。",
-        "action": "关注数据是否改变利率与现金流判断，不提前押注结果。债券继续核对用款期限、信用与久期；自动快照美债4.85%仍为25日，人民币汇率6.677仍为20日，不冒充今日报价。",
+        "title": "就业数据要分月份；债券也要分久期",
+        "fact": "BLS12月1日公布10月职位空缺773.9万，9月修订为752.5万；官方描述为变化不大。11月就业报告预定北京时间12月4日21:30公布。BEA11月25日的10月PCE总体/核心同比仍为3.8%/3.3%，三季度GDP第二次估计环比折年4.3%。",
+        "inference": "摩根资管认为AI投资放缓时美债可能缓冲股票波动；贝莱德提醒没有资产能始终分散风险。通胀冲击下股债仍可能同跌，不能把这种条件判断当降息或债基上涨保证。",
+        "action": "11月28日台账中的兴全稳泰199,880.06元、广发7–10年国开债40,191.04元不是今日余额。近期要用的人民币资金先考虑到账、流动性和短久期安排；美元债观点不能直接套到人民币债基。",
         "sources": [
           {
-            "title": "BLS发布时间",
+            "title": "BLS职位空缺原文",
+            "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+          },
+          {
+            "title": "BLS表A",
+            "url": "https://www.bls.gov/news.release/jolts.a.htm"
+          },
+          {
+            "title": "BLS日历",
             "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
           },
           {
@@ -301,49 +317,61 @@ window.investmentResearch = {
             "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
           },
           {
+            "title": "摩根资产管理原文",
+            "url": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/"
+          },
+          {
             "title": "贝莱德投资研究院原文",
-            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary"
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook"
           }
         ]
       },
       {
-        "title": "额度规则没有新增变化，仍有4项不能确认",
-        "fact": "额度快照12月1日05:20采集、05:21审计：74项中70项有规则，博时006075/050025、T类031611/032048仍未核实。与上一简报相比渠道规则未变；大成纳指A/C直销50元、代销5元，国富全球科技互联直销20万元、代销1万元，均为30日已生效公告口径。",
-        "inference": "国富为主动基金，不属于纳指或标普的大额度机会。最新抓取不等于公告发布于今日，公告上限也不等于订单页可成交额；两个T类公开页缺失不能推断可买。",
-        "action": "按单一渠道核对，不简单相加直销和代销；比较费用与预算后执行已有定投计划。本次没有确认新的单渠道每日≥1,000元指数基金可买机会。",
+        "title": "广发与汇添富的新T类公告，不能当作放开额度",
+        "fact": "已逐页核读：广发030959自12月2日起暂停申购、转换转入及定投，正文说明A/C已暂停；汇添富030574自12月1日起暂停申购、定投，注释说明A/C/E自9月24日起已暂停。自动表仍把这些份额列为未核实。",
+        "inference": "表格其他份额的横线不等于开放。自动源从上次简报74项扩到82项，但19项未核实，且161125、161130从快照消失；数据缺失不能理解为额度为零或恢复申购。",
+        "action": "目前以这里链接的正式公告结论为准；未核实项不进入可买推荐。本次未确认新的单渠道每日≥1,000元指数机会；支付宝与直销仍分别核对，不能简单相加或因额度开放加仓。",
         "sources": [
           {
-            "title": "本次额度快照与原文链接",
-            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/37911a0e5d7e7540579b12830b4e54251c31d402/qdii-limits.json"
+            "title": "广发12月2日官网公告",
+            "url": "https://www.gffunds.com.cn/jjgg/zdsj/202612/P020261202313983214384.pdf"
+          },
+          {
+            "title": "汇添富12月1日正式披露公告",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237375_1.pdf"
+          },
+          {
+            "title": "自动额度审计",
+            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/6f0b813a92ce6e7140ba38e09c9098fa39f54455/qdii-limits.json"
           }
         ]
       },
       {
-        "title": "净值向前更新了，但不是所有基金同一天",
-        "fact": "净值于12月01日07:03检查：64代码成功、0失败，其中13个净值日11月30日、51个11月27日。额度解析器检查59项、原文检查57项，仍记录120次解析失败及本轮官网检查0项。",
-        "inference": "64代码和15只主动基金仍以网站旧持仓为范围；不能声称已覆盖新台账全部持仓，也不能把不同净值日收益拼成完整的12月1日收益。",
-        "action": "保留各基金净值日与核验时刻，未核实额度继续标注。直接读取净值文件曾失败，重试已成功；资料不足的机构旧观点保留原日期。",
+        "title": "净值继续更新，自动行情存在日期滞后",
+        "fact": "净值于12月03日06:37核验64代码、0失败：13个净值日12月2日，51个12月1日。自动行情快照检查于12月2日11:14，但指数/美债观察日仍为11月30日，人民币汇率仍11月23日；额度12月2日15:56采集、15:57审计。",
+        "inference": "获取成功不等于观察日期已更新。自动美债4.93%、美元兑人民币6.6643都不是12月3日报价；64个净值代码也不能证明覆盖最新56项台账。",
+        "action": "保留每项观察日与核验时刻；本页另列补充日线的来源及单源限制。自动额度原文检查59项、正文复核失败3项，不能把解析器69/69成功当全部额度准确。",
         "sources": [
           {
             "title": "净值快照",
-            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/37911a0e5d7e7540579b12830b4e54251c31d402/fund-data.json"
+            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/6f0b813a92ce6e7140ba38e09c9098fa39f54455/fund-data.json"
           },
           {
             "title": "行情快照",
-            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/37911a0e5d7e7540579b12830b4e54251c31d402/market-data.json"
+            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/6f0b813a92ce6e7140ba38e09c9098fa39f54455/market-data.json"
           },
           {
             "title": "额度审计",
-            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/37911a0e5d7e7540579b12830b4e54251c31d402/qdii-limits.json"
+            "url": "https://github.com/hzbwbbdhhs-del/personal-investment-dashboard/blob/6f0b813a92ce6e7140ba38e09c9098fa39f54455/qdii-limits.json"
           }
         ]
       }
     ],
-    "holdingsNote": "12月1日重读11月28日台账，文件哈希未变，56项基金及黄金、7笔卖出在途。该记录不是今日余额；预计30日、1日到账的两笔仍需回单，不自动改成已到账，也不据此认定延迟。网站仍为20261028-alipay-reviewed-v1，旧仓位金额建议及压力测算暂停；直销沿用原确认记录。本次未读取手机或本机浏览器未同步修改，未改持仓、份额或现金。",
-    "quotaNote": "12月1日05:20采集、05:21审计，来源数据日仍为11月27/26日，汇总工具标记11月30日18:14。74项中4项未核实，渠道规则与前次相同；公告全文最近复核仍为11月30日。支付宝和直销订单页未实测，没有确认新的单渠道每日≥1,000元指数基金可买机会。",
-    "counterpoint": "支持修复的是30日继续反弹和此前GDP上修；相反证据是CBOE30日指出保护需求变化有限、实际波动仍高，以及核心通胀和AI回报的不确定性。两面证据均不能确定短线方向。主动管理可能增值但无保证；你的A股偏好、科技重叠与资金用途仍是主要约束。",
+    "holdingsNote": "12月3日重读11月28日台账，哈希未变；56项基金及黄金、7笔卖出的状态仍是当时观察，不是今日余额。预计到账日已过的两笔仍缺更新回单，不自动增加现金或再次扣份额。网站仍为20261028-alipay-reviewed-v1，旧仓位金额建议与压力测算暂停；直销沿用原确认记录。本次未读取手机或本机浏览器独有修改，未改持仓和交易。",
+    "quotaNote": "自动额度12月2日15:56采集、15:57审计，底层数据日12月1日/11月30日，汇总工具标记12月2日01:48。82项中63项自动解析、19项待核；另两只易方达指数基金从范围缺失。今日人工核读两份公告补充7个份额暂停的事实，但未修复自动额度页。订单页额度未实测，没有确认新的大额度可买机会。",
+    "counterpoint": "支持长期机会的是贝莱德对AI应用扩散的判断及摩根资管对多种收益来源的重视；相反证据包括AI最终需求尚不确定、通胀未低、CBOE指出的保护需求。债券可能缓冲增长冲击，也可能在通胀冲击下与股票同跌。主动基金有机会增值但也可能长期跑输；不能只凭近期回撤或反弹决定买卖。",
     "basis": {
-      "repositoryCommit": "37911a0e5d7e7540579b12830b4e54251c31d402",
+      "repositoryCommit": "6f0b813a92ce6e7140ba38e09c9098fa39f54455",
       "holdingsVersion": "20261028-alipay-reviewed-v1",
       "holdingsCount": 72,
       "fundCodeCount": 64,
@@ -352,111 +380,111 @@ window.investmentResearch = {
         "direct": "2026-10-03"
       },
       "funds": {
-        "checkedAt": "2026-11-30T23:03:44.485Z",
-        "updatedAt": "2026-11-30T22:57:33.068Z",
+        "checkedAt": "2026-12-02T22:37:44.074Z",
+        "updatedAt": "2026-12-02T22:37:44.074Z",
         "checkStatus": "success",
         "successCount": 64,
         "failureCount": 0,
         "navDates": {
-          "2026-11-30": 13,
-          "2026-11-27": 51
+          "2026-12-02": 13,
+          "2026-12-01": 51
         },
         "cachedNavDates": {},
         "allStoredNavDates": {
-          "2026-11-30": 13,
-          "2026-11-27": 51
+          "2026-12-02": 13,
+          "2026-12-01": 51
         },
         "failures": [],
-        "navDatesDefinition": "网站旧持仓64代码，并非最新56项台账持仓的完整覆盖核验。"
+        "navDatesDefinition": "网站旧持仓64代码，不代表最新56项支付宝台账的完整覆盖。"
       },
       "market": {
-        "checkedAt": "2026-11-30T15:54:25.910Z",
-        "updatedAt": "2026-11-30T15:54:26.747Z",
+        "checkedAt": "2026-12-02T03:14:23.311Z",
+        "updatedAt": "2026-12-02T03:14:24.019Z",
         "checkStatus": "success",
         "observations": {
           "NDX": {
-            "value": 26726.39,
-            "date": "2026-11-27",
+            "value": 27065.43,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "SPX": {
-            "value": 7297.49,
-            "date": "2026-11-27",
+            "value": 7344.73,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "VIX": {
-            "value": 23.81,
-            "date": "2026-11-27",
+            "value": 21.96,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "VXN": {
-            "value": 33.34,
-            "date": "2026-11-27",
+            "value": 30.46,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "US10Y": {
-            "value": 4.85,
-            "date": "2026-11-25",
+            "value": 4.93,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "USDCNY": {
-            "value": 6.677,
-            "date": "2026-11-20",
+            "value": 6.6643,
+            "date": "2026-11-23",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           }
         }
       },
       "macro": {
         "observations": {
           "FEDFUNDS": {
-            "value": 3.88,
-            "date": "2026-11-26",
+            "value": 3.89,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "CPI": {
             "value": 337.476,
             "date": "2026-10-01",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "PCE": {
             "value": 132.703,
             "date": "2026-10-01",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "UNRATE": {
             "value": 4.1,
             "date": "2026-10-01",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "PAYEMS": {
             "value": 159293,
             "date": "2026-10-01",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           },
           "US10Y": {
-            "value": 4.85,
-            "date": "2026-11-25",
+            "value": 4.93,
+            "date": "2026-11-30",
             "refreshStatus": "success",
-            "lastSuccessAt": "2026-11-30T15:54:25.910Z"
+            "lastSuccessAt": "2026-12-02T03:14:23.311Z"
           }
         }
       },
       "qdii": {
-        "collectedAt": "2026-11-30T21:20:39.459Z",
-        "noticeCheckedAt": "2026-11-30T21:21:21.314Z",
-        "scopeCount": 74,
-        "fullyResolved": 70,
+        "collectedAt": "2026-12-02T07:56:44.703Z",
+        "noticeCheckedAt": "2026-12-02T07:57:27.520Z",
+        "scopeCount": 82,
+        "fullyResolved": 63,
         "unresolved": [
           {
             "code": "006075",
@@ -464,8 +492,78 @@ window.investmentResearch = {
             "reason": "公告正文或渠道对应关系未能可靠复核"
           },
           {
+            "code": "006479",
+            "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "018966",
+            "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币A",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "018967",
+            "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "021773",
+            "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币E",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "030171",
+            "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "030178",
+            "name": "天弘纳斯达克100指数发起(QDII)T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "030574",
+            "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "030911",
+            "name": "华安纳斯达克100ETF联接(QDII)T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "030959",
+            "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "031065",
+            "name": "建信纳斯达克100指数(QDII)T人民币",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "031256",
+            "name": "万家纳斯达克100指数发起式(QDII)T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "031530",
+            "name": "天弘标普500发起(QDII-FOF)T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
             "code": "031611",
             "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "031837",
+            "name": "博时标普500ETF联接T",
+            "reason": "未取得可靠公告时间线"
+          },
+          {
+            "code": "032025",
+            "name": "南方纳斯达克100指数发起(QDII)T",
             "reason": "未取得可靠公告时间线"
           },
           {
@@ -477,11 +575,51 @@ window.investmentResearch = {
             "code": "050025",
             "name": "博时标普500ETF联接A",
             "reason": "公告正文或渠道对应关系未能可靠复核"
+          },
+          {
+            "code": "270042",
+            "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+            "reason": "公告正文或渠道对应关系未能可靠复核"
           }
         ],
         "errors": [
           {
+            "code": "030911",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "030171",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "030574",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "030959",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "031065",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
             "code": "031611",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "032025",
+            "source": "antfund",
+            "message": "Ant Fund context missing"
+          },
+          {
+            "code": "031837",
             "source": "antfund",
             "message": "Ant Fund context missing"
           },
@@ -493,34 +631,34 @@ window.investmentResearch = {
         ],
         "pendingCount": 0,
         "sourceDataDates": [
-          "2026-11-27",
-          "2026-11-26"
+          "2026-12-01",
+          "2026-11-30"
         ],
         "parserHealth": {
           "status": "ok",
-          "checked": 59,
-          "expected": 59,
+          "checked": 69,
+          "expected": 69,
           "coverage": 1
         },
         "officialNotices": {
           "enabled": true,
-          "checked": 57,
-          "found": 57,
-          "parsed": 57,
+          "checked": 59,
+          "found": 59,
+          "parsed": 59,
           "unparsed": 0,
-          "errors": 0,
+          "errors": 2,
           "sourceFailureCount": 0,
           "parseFailureCount": 120,
-          "unresolvedFundCount": 0,
-          "resolvedBySharedNoticeOrCache": 57,
+          "unresolvedFundCount": 2,
+          "resolvedBySharedNoticeOrCache": 59,
           "cacheHitNoticeCount": 567,
-          "downloadedNoticeCount": 120,
+          "downloadedNoticeCount": 123,
           "sources": {
             "announcementIndex": {
-              "eligible": 59,
-              "checked": 59,
-              "found": 57,
-              "errors": 0
+              "eligible": 69,
+              "checked": 69,
+              "found": 59,
+              "errors": 2
             },
             "managerWebsites": {
               "supported": 4,
@@ -531,7 +669,7 @@ window.investmentResearch = {
           }
         },
         "heldActive": {
-          "checkedAt": "2026-11-30T21:21:02.894Z",
+          "checkedAt": "2026-12-02T07:57:07.995Z",
           "count": 15,
           "errors": [
             {
@@ -554,352 +692,832 @@ window.investmentResearch = {
           ]
         },
         "bodyReview": {
-          "count": 98,
-          "failed": 1,
-          "checkedAt": "2026-11-30T21:21:21.272Z"
+          "count": 102,
+          "failed": 3,
+          "checkedAt": "2026-12-02T07:57:27.472Z"
         },
         "comparison": {
           "repository": "https://github.com/promise96319/qdii",
-          "sourceUpdatedAt": "2026-11-30T18:14:52+08:00",
-          "fetchedAt": "2026-11-30T21:21:02.887Z",
+          "sourceUpdatedAt": "2026-12-02T01:48:02+08:00",
+          "fetchedAt": "2026-12-02T07:57:07.987Z",
           "count": 59,
           "error": null
         },
-        "substantiveDiff": [
-          {
-            "code": "000834",
-            "field": "quotaCny",
-            "before": 10,
-            "after": 5
-          },
-          {
-            "code": "008971",
-            "field": "quotaCny",
-            "before": 10,
-            "after": 5
-          },
-          {
-            "code": "018147",
-            "field": "quotaCny",
-            "before": 100,
-            "after": 1000
-          },
-          {
-            "code": "539002",
-            "field": "quotaCny",
-            "before": 100,
-            "after": 1000
-          }
-        ],
-        "channelRuleDiff": [
-          {
-            "code": "018147",
-            "channel": "agency",
-            "before": {
-              "status": "limited",
-              "amount": 100,
-              "effectiveDate": "2026-08-27",
-              "noticeId": "AN202608261828446680"
-            },
-            "after": {
-              "status": "limited",
-              "amount": 1000,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611251832009535"
-            }
-          },
-          {
-            "code": "018147",
-            "channel": "direct",
-            "before": {
-              "status": "limited",
-              "amount": 10000,
-              "effectiveDate": "2026-08-27",
-              "noticeId": "AN202608261828446680"
-            },
-            "after": {
-              "status": "limited",
-              "amount": 10000,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611251832009535"
-            }
-          },
-          {
-            "code": "270042",
-            "channel": "agency",
-            "before": {
-              "status": "suspended",
-              "amount": null,
-              "effectiveDate": "2026-11-12",
-              "noticeId": "AN202611121831641282"
-            },
-            "after": {
-              "status": "suspended",
-              "amount": null,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611261832048804"
-            }
-          },
-          {
-            "code": "270042",
-            "channel": "direct",
-            "before": {
-              "status": "suspended",
-              "amount": null,
-              "effectiveDate": "2026-11-12",
-              "noticeId": "AN202611121831641282"
-            },
-            "after": {
-              "status": "suspended",
-              "amount": null,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611261832048804"
-            }
-          },
-          {
-            "code": "539002",
-            "channel": "agency",
-            "before": {
-              "status": "limited",
-              "amount": 100,
-              "effectiveDate": "2026-08-27",
-              "noticeId": "AN202608261828446680"
-            },
-            "after": {
-              "status": "limited",
-              "amount": 1000,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611251832009535"
-            }
-          },
-          {
-            "code": "539002",
-            "channel": "direct",
-            "before": {
-              "status": "limited",
-              "amount": 10000,
-              "effectiveDate": "2026-08-27",
-              "noticeId": "AN202608261828446680"
-            },
-            "after": {
-              "status": "limited",
-              "amount": 10000,
-              "effectiveDate": "2026-11-26",
-              "noticeId": "AN202611251832009535"
-            }
-          }
-        ],
-        "comparedToRepositoryCommit": "44c5a95f566fa8381ecf1de753a55d6b9941e118",
         "pendingRuleEntries": [],
-        "diffInterpretation": "与11月30日简报所用快照比较，渠道规则未变；今日只重核快照，公告原文复核日仍为11月30日。74项总审计与59项指数解析器范围不同。",
+        "diffInterpretation": "相对12月1日已发布简报，纳指/标普范围新增10个T类，161125/161130从快照缺失；5个原有份额规则由暂停变成未核实，这是解析退化，不证明恢复申购。自动审计63/82与解析器69/69口径不同。",
         "pendingRuleEntryCount": 0,
-        "changesSinceNov28": [
-          {
-            "before": {
-              "code": "006373",
-              "status": "限大额",
-              "quotaCny": 200000,
-              "channels": {
-                "agency": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                },
-                "direct": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                }
+        "indexCount": 67,
+        "heldActiveCount": 15,
+        "changesSincePreviousBrief": {
+          "comparedWith": "work/review-20261201/baseline/qdii-limits.json",
+          "previousAudit": {
+            "checkedAt": "2026-11-30T21:21:21.314Z",
+            "scopeCount": 74,
+            "indexCount": 59,
+            "heldActiveCount": 15,
+            "currentRules": 70,
+            "pendingCount": 0,
+            "fullyResolved": 70,
+            "unresolved": [
+              {
+                "code": "006075",
+                "name": "博时标普500ETF联接C",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
               },
-              "pending": []
-            },
-            "after": {
-              "code": "006373",
-              "status": "限大额",
-              "quotaCny": 200000,
-              "channels": {
-                "agency": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                },
-                "direct": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                }
+              {
+                "code": "031611",
+                "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+                "reason": "未取得可靠公告时间线"
               },
-              "pending": [
-                {
-                  "status": "limited",
-                  "amount": 10000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-30",
-                  "noticeDate": "2026-11-28",
-                  "noticeId": "AN202611281832137314",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown",
-                  "channel": "agency",
-                  "pending": true
-                },
-                {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-30",
-                  "noticeDate": "2026-11-28",
-                  "noticeId": "AN202611281832137314",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown",
-                  "channel": "direct",
-                  "pending": true
-                }
-              ]
-            }
+              {
+                "code": "032048",
+                "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "050025",
+                "name": "博时标普500ETF联接A",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              }
+            ]
           },
-          {
-            "before": {
-              "code": "021842",
-              "status": "限大额",
-              "quotaCny": 200000,
-              "channels": {
-                "agency": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                },
-                "direct": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
-                }
+          "currentAudit": {
+            "checkedAt": "2026-12-02T07:57:27.520Z",
+            "scopeCount": 82,
+            "indexCount": 67,
+            "heldActiveCount": 15,
+            "currentRules": 63,
+            "pendingCount": 0,
+            "fullyResolved": 63,
+            "unresolved": [
+              {
+                "code": "006075",
+                "name": "博时标普500ETF联接C",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
               },
-              "pending": []
+              {
+                "code": "006479",
+                "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "018966",
+                "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币A",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "018967",
+                "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "021773",
+                "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币E",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "030171",
+                "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "030178",
+                "name": "天弘纳斯达克100指数发起(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "030574",
+                "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "030911",
+                "name": "华安纳斯达克100ETF联接(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "030959",
+                "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "031065",
+                "name": "建信纳斯达克100指数(QDII)T人民币",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "031256",
+                "name": "万家纳斯达克100指数发起式(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "031530",
+                "name": "天弘标普500发起(QDII-FOF)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "031611",
+                "name": "招商纳斯达克100ETF发起式联接(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "031837",
+                "name": "博时标普500ETF联接T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "032025",
+                "name": "南方纳斯达克100指数发起(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "032048",
+                "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+                "reason": "未取得可靠公告时间线"
+              },
+              {
+                "code": "050025",
+                "name": "博时标普500ETF联接A",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              },
+              {
+                "code": "270042",
+                "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+                "reason": "公告正文或渠道对应关系未能可靠复核"
+              }
+            ]
+          },
+          "added": [
+            {
+              "code": "030171",
+              "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币"
             },
-            "after": {
-              "code": "021842",
-              "status": "限大额",
-              "quotaCny": 200000,
-              "channels": {
+            {
+              "code": "030178",
+              "name": "天弘纳斯达克100指数发起(QDII)T"
+            },
+            {
+              "code": "030574",
+              "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T"
+            },
+            {
+              "code": "030911",
+              "name": "华安纳斯达克100ETF联接(QDII)T"
+            },
+            {
+              "code": "030959",
+              "name": "广发纳斯达克100ETF联接人民币(QDII)T"
+            },
+            {
+              "code": "031065",
+              "name": "建信纳斯达克100指数(QDII)T人民币"
+            },
+            {
+              "code": "031256",
+              "name": "万家纳斯达克100指数发起式(QDII)T"
+            },
+            {
+              "code": "031530",
+              "name": "天弘标普500发起(QDII-FOF)T"
+            },
+            {
+              "code": "031837",
+              "name": "博时标普500ETF联接T"
+            },
+            {
+              "code": "032025",
+              "name": "南方纳斯达克100指数发起(QDII)T"
+            }
+          ],
+          "removed": [
+            {
+              "code": "161125",
+              "name": "易方达标普500指数人民币A"
+            },
+            {
+              "code": "161130",
+              "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)"
+            }
+          ],
+          "commonRuleDifferences": [
+            {
+              "code": "006479",
+              "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+              "previous": {
                 "agency": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-10-15",
+                  "noticeDate": "2026-10-14",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
                 },
                 "direct": {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-25",
-                  "noticeDate": "2026-11-24",
-                  "noticeId": "AN202611241831976193",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown"
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-10-15",
+                  "noticeDate": "2026-10-14",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
                 }
               },
-              "pending": [
+              "current": {
+                "agency": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                },
+                "direct": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                }
+              }
+            },
+            {
+              "code": "018966",
+              "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币A",
+              "previous": {
+                "agency": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                },
+                "direct": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                }
+              },
+              "current": {
+                "agency": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                },
+                "direct": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                }
+              }
+            },
+            {
+              "code": "018967",
+              "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
+              "previous": {
+                "agency": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                },
+                "direct": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                }
+              },
+              "current": {
+                "agency": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                },
+                "direct": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                }
+              }
+            },
+            {
+              "code": "021773",
+              "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币E",
+              "previous": {
+                "agency": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                },
+                "direct": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-09-24",
+                  "noticeDate": "2026-09-24",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                }
+              },
+              "current": {
+                "agency": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                },
+                "direct": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                }
+              }
+            },
+            {
+              "code": "270042",
+              "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+              "previous": {
+                "agency": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-11-26",
+                  "noticeDate": "2026-11-26",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                },
+                "direct": {
+                  "status": "suspended",
+                  "amount": null,
+                  "effectiveDate": "2026-11-26",
+                  "noticeDate": "2026-11-26",
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": "fund-manager-general"
+                }
+              },
+              "current": {
+                "agency": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                },
+                "direct": {
+                  "status": "unknown",
+                  "amount": null,
+                  "effectiveDate": null,
+                  "noticeDate": null,
+                  "limitBasis": null,
+                  "platform": null,
+                  "scope": null
+                }
+              }
+            }
+          ]
+        },
+        "historicalComparisons": [
+          {
+            "retainedFromBrief": "2026-12-01",
+            "record": {
+              "substantiveDiff": [
                 {
-                  "status": "limited",
-                  "amount": 10000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "sales-agency",
-                  "effectiveDate": "2026-11-30",
-                  "noticeDate": "2026-11-28",
-                  "noticeId": "AN202611281832137314",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown",
-                  "channel": "agency",
-                  "pending": true
+                  "code": "000834",
+                  "field": "quotaCny",
+                  "before": 10,
+                  "after": 5
                 },
                 {
-                  "status": "limited",
-                  "amount": 200000,
-                  "currency": "CNY",
-                  "accountBasis": "single-fund-account-daily-cumulative",
-                  "scope": "specific-channel",
-                  "effectiveDate": "2026-11-30",
-                  "noticeDate": "2026-11-28",
-                  "noticeId": "AN202611281832137314",
-                  "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
-                  "currentAvailability": "unverified",
-                  "parserStatus": "channel-no-limit-shown",
+                  "code": "008971",
+                  "field": "quotaCny",
+                  "before": 10,
+                  "after": 5
+                },
+                {
+                  "code": "018147",
+                  "field": "quotaCny",
+                  "before": 100,
+                  "after": 1000
+                },
+                {
+                  "code": "539002",
+                  "field": "quotaCny",
+                  "before": 100,
+                  "after": 1000
+                }
+              ],
+              "channelRuleDiff": [
+                {
+                  "code": "018147",
+                  "channel": "agency",
+                  "before": {
+                    "status": "limited",
+                    "amount": 100,
+                    "effectiveDate": "2026-08-27",
+                    "noticeId": "AN202608261828446680"
+                  },
+                  "after": {
+                    "status": "limited",
+                    "amount": 1000,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611251832009535"
+                  }
+                },
+                {
+                  "code": "018147",
                   "channel": "direct",
-                  "pending": true
+                  "before": {
+                    "status": "limited",
+                    "amount": 10000,
+                    "effectiveDate": "2026-08-27",
+                    "noticeId": "AN202608261828446680"
+                  },
+                  "after": {
+                    "status": "limited",
+                    "amount": 10000,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611251832009535"
+                  }
+                },
+                {
+                  "code": "270042",
+                  "channel": "agency",
+                  "before": {
+                    "status": "suspended",
+                    "amount": null,
+                    "effectiveDate": "2026-11-12",
+                    "noticeId": "AN202611121831641282"
+                  },
+                  "after": {
+                    "status": "suspended",
+                    "amount": null,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611261832048804"
+                  }
+                },
+                {
+                  "code": "270042",
+                  "channel": "direct",
+                  "before": {
+                    "status": "suspended",
+                    "amount": null,
+                    "effectiveDate": "2026-11-12",
+                    "noticeId": "AN202611121831641282"
+                  },
+                  "after": {
+                    "status": "suspended",
+                    "amount": null,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611261832048804"
+                  }
+                },
+                {
+                  "code": "539002",
+                  "channel": "agency",
+                  "before": {
+                    "status": "limited",
+                    "amount": 100,
+                    "effectiveDate": "2026-08-27",
+                    "noticeId": "AN202608261828446680"
+                  },
+                  "after": {
+                    "status": "limited",
+                    "amount": 1000,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611251832009535"
+                  }
+                },
+                {
+                  "code": "539002",
+                  "channel": "direct",
+                  "before": {
+                    "status": "limited",
+                    "amount": 10000,
+                    "effectiveDate": "2026-08-27",
+                    "noticeId": "AN202608261828446680"
+                  },
+                  "after": {
+                    "status": "limited",
+                    "amount": 10000,
+                    "effectiveDate": "2026-11-26",
+                    "noticeId": "AN202611251832009535"
+                  }
+                }
+              ],
+              "comparedToRepositoryCommit": "44c5a95f566fa8381ecf1de753a55d6b9941e118",
+              "changesSinceNov28": [
+                {
+                  "before": {
+                    "code": "006373",
+                    "status": "限大额",
+                    "quotaCny": 200000,
+                    "channels": {
+                      "agency": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      },
+                      "direct": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      }
+                    },
+                    "pending": []
+                  },
+                  "after": {
+                    "code": "006373",
+                    "status": "限大额",
+                    "quotaCny": 200000,
+                    "channels": {
+                      "agency": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      },
+                      "direct": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      }
+                    },
+                    "pending": [
+                      {
+                        "status": "limited",
+                        "amount": 10000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-30",
+                        "noticeDate": "2026-11-28",
+                        "noticeId": "AN202611281832137314",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown",
+                        "channel": "agency",
+                        "pending": true
+                      },
+                      {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-30",
+                        "noticeDate": "2026-11-28",
+                        "noticeId": "AN202611281832137314",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown",
+                        "channel": "direct",
+                        "pending": true
+                      }
+                    ]
+                  }
+                },
+                {
+                  "before": {
+                    "code": "021842",
+                    "status": "限大额",
+                    "quotaCny": 200000,
+                    "channels": {
+                      "agency": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      },
+                      "direct": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      }
+                    },
+                    "pending": []
+                  },
+                  "after": {
+                    "code": "021842",
+                    "status": "限大额",
+                    "quotaCny": 200000,
+                    "channels": {
+                      "agency": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      },
+                      "direct": {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-25",
+                        "noticeDate": "2026-11-24",
+                        "noticeId": "AN202611241831976193",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611241831976193_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown"
+                      }
+                    },
+                    "pending": [
+                      {
+                        "status": "limited",
+                        "amount": 10000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "sales-agency",
+                        "effectiveDate": "2026-11-30",
+                        "noticeDate": "2026-11-28",
+                        "noticeId": "AN202611281832137314",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown",
+                        "channel": "agency",
+                        "pending": true
+                      },
+                      {
+                        "status": "limited",
+                        "amount": 200000,
+                        "currency": "CNY",
+                        "accountBasis": "single-fund-account-daily-cumulative",
+                        "scope": "specific-channel",
+                        "effectiveDate": "2026-11-30",
+                        "noticeDate": "2026-11-28",
+                        "noticeId": "AN202611281832137314",
+                        "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611281832137314_1.pdf",
+                        "currentAvailability": "unverified",
+                        "parserStatus": "channel-no-limit-shown",
+                        "channel": "direct",
+                        "pending": true
+                      }
+                    ]
+                  }
                 }
               ]
-            }
+            },
+            "use": "历史比较，非本次额度变化。"
           }
         ],
-        "indexCount": 59,
-        "heldActiveCount": 15,
-        "changesSincePreviousBrief": []
+        "manualNoticeClarifications": [
+          {
+            "codes": [
+              "030959"
+            ],
+            "existingSuspendedCodes": [
+              "270042",
+              "006479"
+            ],
+            "publicationDate": "2026-12-02",
+            "effectiveDate": "2026-12-02",
+            "url": "https://www.gffunds.com.cn/jjgg/zdsj/202612/P020261202313983214384.pdf",
+            "sha256": "71564e1d21e8358aa110341865f65be31b158ce0e2705a1765379db70078eb40",
+            "readPages": [
+              1,
+              2
+            ],
+            "renderedPagesInspected": [
+              1,
+              2
+            ],
+            "rules": "T类自12月2日起暂停申购、转换转入及定额/不定额投资；正文同时明确A/C已经暂停。表格其他列的横线不代表开放。",
+            "hosting": "基金管理人官网",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "status": "notice_suspension_confirmed",
+            "orderPageVerified": false,
+            "limit": "本次人工核读的公告事实，尚未修复自动额度表；不把未知值补成可买金额，不能据横线认定开放。"
+          },
+          {
+            "codes": [
+              "030574"
+            ],
+            "existingSuspendedCodes": [
+              "018966",
+              "018967",
+              "021773"
+            ],
+            "publicationDate": "2026-12-01",
+            "effectiveDate": "2026-12-01",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237375_1.pdf",
+            "sha256": "83fcf0ccd30596cfc442c0a4dcdd6f0867fc9fc4860c3fcc7f0cc0bb0d5c9a31",
+            "readPages": [
+              1,
+              2,
+              3
+            ],
+            "renderedPagesInspected": [
+              1,
+              2,
+              3
+            ],
+            "rules": "T类自12月1日起暂停申购及定投；注释明确A/C/E等份额自9月24日起已经暂停，恢复另行公告。",
+            "hosting": "东方财富托管基金管理人正式披露PDF",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "status": "notice_suspension_confirmed",
+            "orderPageVerified": false,
+            "limit": "本次人工核读的公告事实，尚未修复自动额度表；不把未知值补成可买金额，不能据横线认定开放。"
+          }
+        ]
       },
       "events": [
         {
@@ -1109,7 +1727,7 @@ window.investmentResearch = {
           "scheduledAt": "2026-11-25T08:30:00-05:00",
           "beijingScheduledAt": "2026-11-25T21:30:00+08:00",
           "statusAtReview": "published",
-          "reviewedAt": "2026-12-01T00:25:18.640Z",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
           "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
           "reviewNote": "本次实际重读两份BEA原文，发布日期25日保留；非待公布。",
           "publishedAt": "2026-11-25T08:30:00-05:00",
@@ -1147,7 +1765,7 @@ window.investmentResearch = {
           "publishedAt": "2026-11-25T08:30:00-05:00",
           "observationPeriod": "2026-10",
           "statusAtReview": "published",
-          "reviewedAt": "2026-12-01T00:25:18.640Z",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
           "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
           "headlineYoyPct": 3.8,
           "coreYoyPct": 3.3,
@@ -1162,7 +1780,7 @@ window.investmentResearch = {
           "publishedAt": "2026-11-25T08:30:00-05:00",
           "observationPeriod": "2026-Q3",
           "statusAtReview": "published",
-          "reviewedAt": "2026-12-01T00:25:18.640Z",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
           "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
           "realGdpAnnualizedQoqPct": 4.3,
           "realGdpQoqPct": 1.1,
@@ -1188,12 +1806,18 @@ window.investmentResearch = {
           "observationPeriod": "2026-10",
           "scheduledAt": "2026-12-01T10:00:00-05:00",
           "beijingScheduledAt": "2026-12-01T23:00:00+08:00",
-          "statusAtReview": "not_yet_published",
-          "value": null,
-          "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-          "reviewedAt": "2026-12-01T00:25:18.640Z",
+          "statusAtReview": "published",
+          "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
           "calendarLastModified": "2026-11-09",
-          "reviewNote": "BLS官方日历已通过网页读取核对；直接HTTP下载403，未当日历无数据。仅预定时间，尚无结果。"
+          "reviewNote": "实际核读BLS12月1日正文及表A；观察期10月，9月修订值752.5万。BLS称变化不大，21.4万点估计差不直接解释为显著增长。直接HTTP403，网页读取成功。",
+          "publishedAt": "2026-12-01T10:00:00-05:00",
+          "jobOpeningsThousandsSa": 7739,
+          "previousMonthJobOpeningsThousandsSaRevised": 7525,
+          "jobOpeningsRatePct": 4.6,
+          "hiresThousandsSa": 5365,
+          "totalSeparationsThousandsSa": 5202,
+          "tableUrl": "https://www.bls.gov/news.release/jolts.a.htm"
         },
         {
           "name": "美国11月就业报告",
@@ -1203,9 +1827,9 @@ window.investmentResearch = {
           "statusAtReview": "not_yet_published",
           "value": null,
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
-          "reviewedAt": "2026-12-01T00:25:18.640Z",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
           "calendarLastModified": "2026-11-09",
-          "reviewNote": "仅预定发布时间；不预填就业或失业率数据。"
+          "reviewNote": "实际重读BLS日历，仍预定12月4日08:30美东、21:30北京；尚未公布，不预填结果。"
         }
       ],
       "additionalObservation": {
@@ -1264,21 +1888,22 @@ window.investmentResearch = {
       ],
       "limits": [
         "已核读11月28日台账；网站持仓仍是10月28日版本。旧比例、逐只金额建议与压力测算暂停，待完成持仓和在途同步。",
-        "11月28日台账不是12月1日余额，预计到账日期不证明实际到账，本次不改交易、现金。",
-        "64净值代码属旧持仓范围：13个30日、51个27日，不能当同日全账户收益。",
-        "30日标普和VIX收盘仅Yahoo，VXN仍27日；Nasdaq官网只有末值一致，前收、涨跌额及涨幅异常字段弃用。",
-        "贝莱德原文入口已变预告，旧PDF返回HTML未取得全文，保留旧核读日期和已到期状态。",
-        "机构观点分别保留原发布日期、适用期限及实际核读时间，旧观点不因检查而变新。",
-        "额度74项中4项未核实，解析120次失败、官网本轮检查0项；公告上限不保证实际可成交。",
-        "BLS日历直接下载403，但已通过网页读取核对；预定发布不等于结果已公布。",
-        "本机独有修改不在任务可见范围；其他页面布局及刷新频率未改。"
+        "11月28日台账不是12月3日余额；7笔卖出状态不自动向后推进，预计到账不等于到账。",
+        "净值64代码属旧持仓范围，13个2日、51个1日，不能拼成完整当日收益。",
+        "12月2日标普、VIX只有Yahoo日线；VXN为1日，官方VIX CSV也仅至1日。",
+        "Nasdaq官网末值与日线近似一致，异常前收、涨跌额及0%涨幅弃用。",
+        "自动行情观察日滞后于获取时刻，补充研究没有改变其他页面行情与刷新频率。",
+        "额度自动审计19项待核，2项场外指数基金缺失；人工公告核读独立保存，未把未知值填成开放或可买金额。",
+        "支付宝和直销订单页未核实，公告规则不保证具体申请确认。",
+        "BLS直接HTTP403，网页读取原文及表A成功；3篇未重读机构资料保留旧日期。",
+        "本机浏览器独有修改不可见，本次只发布研究与对应缓存版本。"
       ],
       "fileHashes": {
         "portfolio-data.js": "0bfa31f8a779fa1b01bdc8f6bf7fa98768b68b7b74da17f907a53b1c0dc2566e",
         "portfolio-status.json": "f30b5af72a048bc6bb8ee12c1c2e8ea122b7fafe55dcb8cdbe04544ec9cb03a5",
-        "fund-data.json": "0d52c9d5509176ea8da7f964c88073d5df2daff0419bd37150a75c3b77d14cc8",
-        "market-data.json": "f63cb88feb955b0d12f486d9adf96c10ea49604250f3f94429a016a38b6927d6",
-        "qdii-limits.json": "fa2e6de2651a1aa11d2f03b884624eec4173f0f24cf85c1b5cf2d533ad0f5003"
+        "fund-data.json": "f4bfcd2ed863ab901ef00be084dbd7ce67a5dd530ec054c7886708bd29bb2af0",
+        "market-data.json": "0a43607fb7779e792f9bc745c2af59a5db96e05ab47ced968a69092ede8ba680",
+        "qdii-limits.json": "2cb3ee9c9ac54c65f6343ce1b297e63595c2c3a5e5aaad59489200482309b9ba"
       },
       "settlementStatus": {
         "schemaVersion": 1,
@@ -1297,14 +1922,15 @@ window.investmentResearch = {
       "diagnostics": {
         "remainingLimits": [
           "已核读11月28日台账；网站持仓仍是10月28日版本。旧比例、逐只金额建议与压力测算暂停，待完成持仓和在途同步。",
-          "11月28日台账不是12月1日余额，预计到账日期不证明实际到账，本次不改交易、现金。",
-          "64净值代码属旧持仓范围：13个30日、51个27日，不能当同日全账户收益。",
-          "30日标普和VIX收盘仅Yahoo，VXN仍27日；Nasdaq官网只有末值一致，前收、涨跌额及涨幅异常字段弃用。",
-          "贝莱德原文入口已变预告，旧PDF返回HTML未取得全文，保留旧核读日期和已到期状态。",
-          "机构观点分别保留原发布日期、适用期限及实际核读时间，旧观点不因检查而变新。",
-          "额度74项中4项未核实，解析120次失败、官网本轮检查0项；公告上限不保证实际可成交。",
-          "BLS日历直接下载403，但已通过网页读取核对；预定发布不等于结果已公布。",
-          "本机独有修改不在任务可见范围；其他页面布局及刷新频率未改。"
+          "11月28日台账不是12月3日余额；7笔卖出状态不自动向后推进，预计到账不等于到账。",
+          "净值64代码属旧持仓范围，13个2日、51个1日，不能拼成完整当日收益。",
+          "12月2日标普、VIX只有Yahoo日线；VXN为1日，官方VIX CSV也仅至1日。",
+          "Nasdaq官网末值与日线近似一致，异常前收、涨跌额及0%涨幅弃用。",
+          "自动行情观察日滞后于获取时刻，补充研究没有改变其他页面行情与刷新频率。",
+          "额度自动审计19项待核，2项场外指数基金缺失；人工公告核读独立保存，未把未知值填成开放或可买金额。",
+          "支付宝和直销订单页未核实，公告规则不保证具体申请确认。",
+          "BLS直接HTTP403，网页读取原文及表A成功；3篇未重读机构资料保留旧日期。",
+          "本机浏览器独有修改不可见，本次只发布研究与对应缓存版本。"
         ],
         "sourceRecovery": [
           {
@@ -1337,122 +1963,144 @@ window.investmentResearch = {
         },
         "currentSourceChecks": [
           {
-            "source": "摩根资产管理",
-            "url": "https://am.jpmorgan.com/wr/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/where-to-invest-in-stocks-amidst-ai-selloff/",
-            "publicationDate": "2026-11-22",
-            "fetchedAt": "2026-12-01T00:12:57.764529+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "source": "贝莱德投资研究院",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+            "publicationDate": "2026-12-01",
+            "fetchedAt": "2026-12-03T00:05:42.286915+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "重读仍为11月22日原文，保留已到期状态，现金流和分散框架不等于今日行情判断。"
+            "note": "实际核读2027展望正文、债券与组合广度章节，替换旧周评；旧文归档，未改其原核读日。"
+          },
+          {
+            "source": "摩根资产管理",
+            "url": "https://am.jpmorgan.com/wr/en/asset-management/institutional/insights/market-insights/market-updates/on-the-minds-of-investors/monthly-views-and-perspectives-back-to-the-question-of-discipline/",
+            "publicationDate": "2026-11-30",
+            "fetchedAt": "2026-12-03T00:07:40.853087+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "status": "success",
+            "note": "实际核读11月30日新月评；保留股债对冲的条件和不可靠时期，原22日文章归档。"
           },
           {
             "source": "先锋领航 Vanguard",
             "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/navigating-the-ai-hype-cycle-a-case-for-active.html",
             "publicationDate": "2026-10-21",
-            "fetchedAt": "2026-12-01T00:12:57.165945+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:39.233250+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "重读10月21日正文，费用与主动管理的条件仍是长期方法，发布日期不变。"
+            "note": "实际重读10月21日正文，保留合理费用与主动管理未必产生超额收益的条件。"
           },
           {
             "source": "普信 T. Rowe Price",
             "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
             "publicationDate": "2026-11-27",
-            "fetchedAt": "2026-12-01T00:12:56.975560+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:39.198830+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "重读11月27日美国市场、经济段落及表格；周报不能代替30日收盘，个股与其他地区消息不作独立事实。"
+            "note": "实际重读11月27日美国市场及宏观段落、周度表格；仅用作历史背景。"
           },
           {
             "source": "芝加哥期权交易所 Cboe",
             "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
             "publicationDate": "2026-11-30",
-            "fetchedAt": "2026-12-01T00:20:12.931043+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:40.639396+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "重读11月30日新一期全文，分析上一周VIX下降与保护需求；不采用未独立核实的政策概率作事实。"
+            "note": "实际重读11月30日全文，观点针对上一周保护需求及波动结构，不扩展为12月2日判断。"
           },
           {
             "source": "嘉信理财 Schwab",
             "url": "https://www.schwab.com/learn/story/todays-options-market-update",
-            "publicationDate": "2026-11-30",
-            "fetchedAt": "2026-12-01T00:12:57.808574+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "publicationDate": "2026-12-02",
+            "fetchedAt": "2026-12-03T00:05:39.916145+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "重读11月30日盘中市场与风险段落，保留盘中口径；本周日程另核读BLS，未把盘中行情改称收盘。"
+            "note": "实际核读12月2日盘中评论及波动段落；新作者、发布日期独立记录。"
           },
           {
             "source": "pce",
             "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
-            "fetchedAt": "2026-12-01T00:12:58.670272+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:40.565607+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "原文日期不变。"
+            "note": "只使用带观察日期的字段；报价限制见supplementalMarket。"
           },
           {
             "source": "gdp",
             "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
-            "fetchedAt": "2026-12-01T00:12:58.676195+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:40.555782+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "原文日期不变。"
+            "note": "只使用带观察日期的字段；报价限制见supplementalMarket。"
           },
           {
             "source": "nasdaq",
             "url": "https://indexes.nasdaq.com/Index/Overview/NDX",
-            "fetchedAt": "2026-12-01T00:12:59.657415+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:42.084513+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "CBOE CSV末日27日；Nasdaq仅使用末值，其余异常字段见报价记录。"
+            "note": "只使用带观察日期的字段；报价限制见supplementalMarket。"
           },
           {
             "source": "cboe_vix",
             "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-            "fetchedAt": "2026-12-01T00:12:58.322383+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "fetchedAt": "2026-12-03T00:05:42.222780+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
             "status": "success",
-            "note": "CBOE CSV末日27日；Nasdaq仅使用末值，其余异常字段见报价记录。"
+            "note": "只使用带观察日期的字段；报价限制见supplementalMarket。"
           },
           {
-            "source": "贝莱德",
-            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
-            "status": "source_changed",
-            "checkedAt": "2026-12-01T00:25:18.640Z",
-            "oldPublicationDate": "2026-11-23",
-            "oldReviewedAt": "2026-11-30",
-            "note": "已读预告；未能取得23日原PDF，不更新旧文核读日。"
+            "source": "BLS职位空缺",
+            "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+            "status": "success_via_web",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "directDownloadError": "HTTP403"
+          },
+          {
+            "source": "BLS表A",
+            "url": "https://www.bls.gov/news.release/jolts.a.htm",
+            "status": "success_via_web",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "directDownloadError": null
           },
           {
             "source": "BLS日历",
             "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
             "status": "success_via_web",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "directDownloadError": "HTTP403",
-            "calendarLastModified": "2026-11-09"
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "directDownloadError": "HTTP403"
           },
           {
-            "source": "净值基准文件",
-            "status": "recovered",
-            "initialError": "SSL EOF",
-            "retry": [
-              {
-                "file": "fund-data.json",
-                "url": "https://raw.githubusercontent.com/hzbwbbdhhs-del/personal-investment-dashboard/37911a0e5d7e7540579b12830b4e54251c31d402/fund-data.json",
-                "status": "success",
-                "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
-                "originalError": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
-                "fetchedAt": "2026-12-01T00:18:40.788290+00:00",
-                "sha256": "0d52c9d5509176ea8da7f964c88073d5df2daff0419bd37150a75c3b77d14cc8"
-              }
-            ]
+            "source": "gf-t-dec2",
+            "url": "https://www.gffunds.com.cn/jjgg/zdsj/202612/P020261202313983214384.pdf",
+            "fetchedAt": "2026-12-03T00:06:50.997036+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "status": "success",
+            "note": "全文和表格逐页视觉核对；人工澄清不混入自动成功数量。"
+          },
+          {
+            "source": "htf-t-dec1",
+            "url": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237375_1.pdf",
+            "fetchedAt": "2026-12-03T00:06:53.087524+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "status": "success",
+            "note": "全文和表格逐页视觉核对；人工澄清不混入自动成功数量。"
           },
           {
             "source": "最新持仓台账",
             "status": "success",
             "observationDate": "2026-11-28",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "sha256": "5ba63df67dd124526bf6776deafe34ee5a978f09edd871be913de16a53fc1c20",
-            "note": "相同文件重读，未产生新的账户观察。"
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "sha256": "5ba63df67dd124526bf6776deafe34ee5a978f09edd871be913de16a53fc1c20"
+          },
+          {
+            "source": "QDII自动源",
+            "status": "partial",
+            "unresolvedCount": 19,
+            "omittedCodes": [
+              "161125",
+              "161130"
+            ],
+            "reviewedAt": "2026-12-03T00:11:32.901Z"
           }
         ],
         "priorSourceChecks": [
@@ -2871,6 +3519,124 @@ window.investmentResearch = {
               "032048"
             ],
             "note": "快照报告Ant Fund context missing；不认定可买。"
+          },
+          {
+            "source": "摩根资产管理",
+            "url": "https://am.jpmorgan.com/wr/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/where-to-invest-in-stocks-amidst-ai-selloff/",
+            "publicationDate": "2026-11-22",
+            "fetchedAt": "2026-12-01T00:12:57.764529+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "重读仍为11月22日原文，保留已到期状态，现金流和分散框架不等于今日行情判断。"
+          },
+          {
+            "source": "先锋领航 Vanguard",
+            "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/navigating-the-ai-hype-cycle-a-case-for-active.html",
+            "publicationDate": "2026-10-21",
+            "fetchedAt": "2026-12-01T00:12:57.165945+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "重读10月21日正文，费用与主动管理的条件仍是长期方法，发布日期不变。"
+          },
+          {
+            "source": "普信 T. Rowe Price",
+            "url": "https://www.troweprice.com/en/us/insights/global-markets-weekly-update",
+            "publicationDate": "2026-11-27",
+            "fetchedAt": "2026-12-01T00:12:56.975560+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "重读11月27日美国市场、经济段落及表格；周报不能代替30日收盘，个股与其他地区消息不作独立事实。"
+          },
+          {
+            "source": "芝加哥期权交易所 Cboe",
+            "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+            "publicationDate": "2026-11-30",
+            "fetchedAt": "2026-12-01T00:20:12.931043+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "重读11月30日新一期全文，分析上一周VIX下降与保护需求；不采用未独立核实的政策概率作事实。"
+          },
+          {
+            "source": "嘉信理财 Schwab",
+            "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+            "publicationDate": "2026-11-30",
+            "fetchedAt": "2026-12-01T00:12:57.808574+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "重读11月30日盘中市场与风险段落，保留盘中口径；本周日程另核读BLS，未把盘中行情改称收盘。"
+          },
+          {
+            "source": "pce",
+            "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+            "fetchedAt": "2026-12-01T00:12:58.670272+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "原文日期不变。"
+          },
+          {
+            "source": "gdp",
+            "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+            "fetchedAt": "2026-12-01T00:12:58.676195+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "原文日期不变。"
+          },
+          {
+            "source": "nasdaq",
+            "url": "https://indexes.nasdaq.com/Index/Overview/NDX",
+            "fetchedAt": "2026-12-01T00:12:59.657415+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "CBOE CSV末日27日；Nasdaq仅使用末值，其余异常字段见报价记录。"
+          },
+          {
+            "source": "cboe_vix",
+            "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+            "fetchedAt": "2026-12-01T00:12:58.322383+00:00",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "status": "success",
+            "note": "CBOE CSV末日27日；Nasdaq仅使用末值，其余异常字段见报价记录。"
+          },
+          {
+            "source": "贝莱德",
+            "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+            "status": "source_changed",
+            "checkedAt": "2026-12-01T00:25:18.640Z",
+            "oldPublicationDate": "2026-11-23",
+            "oldReviewedAt": "2026-11-30",
+            "note": "已读预告；未能取得23日原PDF，不更新旧文核读日。"
+          },
+          {
+            "source": "BLS日历",
+            "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+            "status": "success_via_web",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "directDownloadError": "HTTP403",
+            "calendarLastModified": "2026-11-09"
+          },
+          {
+            "source": "净值基准文件",
+            "status": "recovered",
+            "initialError": "SSL EOF",
+            "retry": [
+              {
+                "file": "fund-data.json",
+                "url": "https://raw.githubusercontent.com/hzbwbbdhhs-del/personal-investment-dashboard/37911a0e5d7e7540579b12830b4e54251c31d402/fund-data.json",
+                "status": "success",
+                "error": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+                "originalError": "<urlopen error EOF occurred in violation of protocol (_ssl.c:1129)>",
+                "fetchedAt": "2026-12-01T00:18:40.788290+00:00",
+                "sha256": "0d52c9d5509176ea8da7f964c88073d5df2daff0419bd37150a75c3b77d14cc8"
+              }
+            ]
+          },
+          {
+            "source": "最新持仓台账",
+            "status": "success",
+            "observationDate": "2026-11-28",
+            "reviewedAt": "2026-12-01T00:25:18.640Z",
+            "sha256": "5ba63df67dd124526bf6776deafe34ee5a978f09edd871be913de16a53fc1c20",
+            "note": "相同文件重读，未产生新的账户观察。"
           }
         ]
       },
@@ -3358,15 +4124,84 @@ window.investmentResearch = {
           "reviewedAt": "2026-11-30",
           "reviewedAtTime": "2026-11-30T00:30:04.581Z",
           "checkStatus": "success"
+        },
+        {
+          "id": "blackrock",
+          "organization": "贝莱德投资研究院",
+          "author": "贝莱德投资研究院团队 · 本期视频 Ehsan Khoman",
+          "date": "2026-11-23",
+          "reviewAfter": "2026-11-30",
+          "horizon": "2027年通胀与利率情景，非即时交易信号",
+          "title": "通胀缓解仍有条件，偏好中短期美债",
+          "view": "贝莱德预计能源冲击减弱有助2027年通胀降温，但核心服务价格仍有压力；预计12月和2027年上半年各加息25个基点，少于其描述的市场预期，偏好中短期美债。",
+          "relevance": "为你的债券久期选择提供一种参考，但美元债不能直接替代人民币流动性。纳指与主动科技仍需面对利率及盈利不确定性。",
+          "limit": "历史机构预测，非已确定政策。当前滚动链接已替换为展望预告，23日旧文PDF未能取得；本卡保留此前核读内容，不把预告当2027年展望全文。",
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "themes": [
+            "利率",
+            "债券",
+            "通胀"
+          ],
+          "reviewedAt": "2026-11-30",
+          "reviewedAtTime": "2026-11-30T00:30:04.581Z",
+          "checkStatus": "source_changed",
+          "reviewedUrl": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
+          "reviewNote": "12月1日检查时滚动页已变为11月30日的2027展望发布预告；旧文PDF入口返回HTML，未成功重读23日全文，保留11月30日核读日期和原适用期限。",
+          "publicationEvidence": "官方正文视频标记Weekly video_20261123，官方关联PDF标题日期为November 23, 2026。",
+          "checkedAt": "2026-12-01T00:25:18.640Z"
+        },
+        {
+          "id": "jpm",
+          "organization": "摩根资产管理",
+          "author": "Gabriela Santos、Tai Hui",
+          "date": "2026-11-22",
+          "reviewAfter": "2026-11-30",
+          "horizon": "中期AI投资周期，非每日涨跌预测",
+          "title": "AI投入仍有支撑，关注现金流与变现能力",
+          "view": "摩根资管认为AI资本开支短期仍有支撑，但融资成本和投资回报会影响后续速度；应关注盈利、自由现金流与实际应用，而不只追逐基础设施投资热度，并考虑科技以外的分散。",
+          "relevance": "你的纳指与主动科技QDII可能持有相近公司。降低A股暴露后，仍需检查行业重叠和估值；长期被动定投与主动选股观点应分开管理。",
+          "limit": "机构判断并不保证AI盈利兑现或短期止跌。文章对其他地区的积极看法不代表应追逐近期强势市场；基金数量增加也不等于分散。",
+          "url": "https://am.jpmorgan.com/wr/en/asset-management/liq/insights/market-insights/market-updates/on-the-minds-of-investors/where-to-invest-in-stocks-amidst-ai-selloff/",
+          "themes": [
+            "科技",
+            "现金流",
+            "分散"
+          ],
+          "reviewedAt": "2026-12-01",
+          "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+          "checkStatus": "success",
+          "reviewNote": "重读仍为11月22日原文，保留已到期状态，现金流和分散框架不等于今日行情判断。"
+        },
+        {
+          "id": "schwab",
+          "organization": "嘉信理财 Schwab",
+          "author": "Nathan Peterson；引述 Alexandra Semenova",
+          "date": "2026-11-30",
+          "reviewAfter": "2026-12-02",
+          "title": "反弹延续，AI仍需兑现投资回报",
+          "horizon": "11月30日盘中背景；本周数据日程另以官方日历核对",
+          "view": "嘉信11月30日盘中评论观察到反弹动能，并提醒本周就业数据和科技公司消息密集；Alexandra Semenova认为AI投资进入更需要证明回报的阶段。",
+          "relevance": "可为纳指和主动科技的共同风险提供背景，但盘中情绪不能直接推导你的QDII净值或短线买卖时点。",
+          "limit": "核读盘中市场及风险段落，不将盘中价格当收盘；个股合并、人物与监管消息未独立核实，不用于交易建议。短期评论于12月2日复核。",
+          "url": "https://www.schwab.com/learn/story/todays-options-market-update",
+          "themes": [
+            "科技",
+            "波动率",
+            "纪律"
+          ],
+          "reviewNote": "重读11月30日盘中市场与风险段落，保留盘中口径；本周日程另核读BLS，未把盘中行情改称收盘。",
+          "reviewedAt": "2026-12-01",
+          "reviewedAtTime": "2026-12-01T00:25:18.640Z",
+          "checkStatus": "success"
         }
       ],
       "execution": {
         "scheduledLocalTime": "08:00",
         "timezone": "Asia/Shanghai",
-        "triggeredAt": "2026-12-01T00:12:23.985Z",
-        "completedReviewAt": "2026-12-01T00:25:18.640Z",
-        "previousDeployedReviewDate": "2026-11-30",
-        "note": "实际核读完成时刻，发布及线上验证另存；不当数据观察日期。"
+        "triggeredAt": "2026-12-03T00:02:10.068Z",
+        "completedReviewAt": "2026-12-03T00:11:32.901Z",
+        "previousDeployedReviewDate": "2026-12-01",
+        "note": "12月2日仅有核读文件，未发布；本次从当前main和线上12月1日研究版本独立复核，实际发布状态另存。"
       },
       "crossChecks": [
         {
@@ -3434,6 +4269,14 @@ window.investmentResearch = {
           "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/global-weekly-commentary",
           "fact": "页面预告12月1日发布2027年展望；链接的outlook页本次仍为2026年第四季度内容。",
           "excluded": "预告并非展望正文；23日旧PDF入口返回HTML，旧观点核读日保持11月30日，不声称已读2027年观点。"
+        },
+        {
+          "title": "贝莱德2027展望正文已核读",
+          "publicationDate": "2026-12-01",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
+          "url": "https://www.blackrock.com/corporate/insights/blackrock-investment-institute/outlook",
+          "fact": "本次取得正文并替换历史周评，不再沿用12月1日未取得全文的状态。",
+          "limit": "原预告和旧文记录保留历史时间；机构预测不当当日宏观数据。"
         }
       ],
       "quotaOriginalReviews": [
@@ -3805,84 +4648,204 @@ window.investmentResearch = {
           "renderedReviewAt": "2026-11-28",
           "reviewNote": "今日重新读取全文；文件哈希与前次逐页核验版相同。",
           "sha256": "47b57340e088fb3fdf3635ec54eff2162b887cd5e2a15d9e8afeb5725c0fac4f"
+        },
+        {
+          "codes": [
+            "030959"
+          ],
+          "existingSuspendedCodes": [
+            "270042",
+            "006479"
+          ],
+          "publicationDate": "2026-12-02",
+          "effectiveDate": "2026-12-02",
+          "url": "https://www.gffunds.com.cn/jjgg/zdsj/202612/P020261202313983214384.pdf",
+          "sha256": "71564e1d21e8358aa110341865f65be31b158ce0e2705a1765379db70078eb40",
+          "readPages": [
+            1,
+            2
+          ],
+          "renderedPagesInspected": [
+            1,
+            2
+          ],
+          "rules": "T类自12月2日起暂停申购、转换转入及定额/不定额投资；正文同时明确A/C已经暂停。表格其他列的横线不代表开放。",
+          "hosting": "基金管理人官网",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
+          "status": "notice_suspension_confirmed",
+          "orderPageVerified": false,
+          "limit": "本次人工核读的公告事实，尚未修复自动额度表；不把未知值补成可买金额，不能据横线认定开放。"
+        },
+        {
+          "codes": [
+            "030574"
+          ],
+          "existingSuspendedCodes": [
+            "018966",
+            "018967",
+            "021773"
+          ],
+          "publicationDate": "2026-12-01",
+          "effectiveDate": "2026-12-01",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237375_1.pdf",
+          "sha256": "83fcf0ccd30596cfc442c0a4dcdd6f0867fc9fc4860c3fcc7f0cc0bb0d5c9a31",
+          "readPages": [
+            1,
+            2,
+            3
+          ],
+          "renderedPagesInspected": [
+            1,
+            2,
+            3
+          ],
+          "rules": "T类自12月1日起暂停申购及定投；注释明确A/C/E等份额自9月24日起已经暂停，恢复另行公告。",
+          "hosting": "东方财富托管基金管理人正式披露PDF",
+          "reviewedAt": "2026-12-03T00:11:32.901Z",
+          "status": "notice_suspension_confirmed",
+          "orderPageVerified": false,
+          "limit": "本次人工核读的公告事实，尚未修复自动额度表；不把未知值补成可买金额，不能据横线认定开放。"
         }
       ],
       "supplementalMarket": {
-        "provider": "Yahoo日线；纳指末值另对照Nasdaq",
-        "checkedAt": "2026-12-01T00:25:18.640Z",
+        "provider": "Yahoo日线；纳指末值对照Nasdaq",
+        "checkedAt": "2026-12-03T00:11:32.901Z",
         "observations": {
           "ndx": {
-            "value": 27065.431640625,
-            "date": "2026-11-30",
-            "previousClose": 26726.390625,
-            "previousDate": "2026-11-27",
-            "changePct": 1.2685626741826495,
+            "value": 27367.5546875,
+            "date": "2026-12-02",
+            "previousClose": 27523.76953125,
+            "previousDate": "2026-12-01",
+            "changePct": -0.5675634057778156,
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=1mo",
-            "fetchedAt": "2026-12-01T00:12:55.086305+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "use": "2026-11-30日线收盘，非12月1日实时行情",
+            "fetchedAt": "2026-12-03T00:05:12.553872+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "use": "2026-12-02日线收盘，非12月3日实时行情",
             "referencePeak": 31224.69,
-            "drawdownPct": -13.320415220695548,
+            "drawdownPct": -12.352837810399397,
             "crossCheck": {
-              "date": "2026-11-30",
-              "value": 27065.43,
+              "date": "2026-12-02",
+              "value": 27367.56,
               "url": "https://indexes.nasdaq.com/Index/Overview/NDX",
-              "reviewedAt": "2026-12-01T00:25:18.640Z",
+              "reviewedAt": "2026-12-03T00:11:32.901Z",
               "rejectedFields": {
-                "previousClose": 27065.43,
-                "netChange": 334.16,
+                "previousClose": 27367.56,
+                "netChange": -149.74,
                 "changePct": 0.0
               },
-              "use": "仅官网末值与日线一致；前收重复末值、涨跌额和涨幅不符，弃用这三字段，涨幅按Yahoo有效前收计算。"
+              "use": "官网末值与日线相差不足0.01点；前收重复末值，涨跌额及涨幅不符，弃用这三字段。涨幅按有日期的有效相邻日线复算。"
             }
           },
           "spx": {
-            "value": 7344.72998046875,
-            "date": "2026-11-30",
-            "previousClose": 7297.490234375,
-            "previousDate": "2026-11-27",
-            "changePct": 0.6473423680819268,
+            "value": 7401.259765625,
+            "date": "2026-12-02",
+            "previousClose": 7404.2001953125,
+            "previousDate": "2026-12-01",
+            "changePct": -0.039712995461160805,
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=1mo",
-            "fetchedAt": "2026-12-01T00:12:55.143078+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "use": "2026-11-30日线收盘，非12月1日实时行情",
-            "limit": "30日收盘只有Yahoo日线，本次未取得同日独立官方交叉核实。"
+            "fetchedAt": "2026-12-03T00:05:13.537308+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "use": "2026-12-02日线收盘，非12月3日实时行情",
+            "limit": "12月2日收盘为Yahoo单源，本次未取得同日独立官方交叉核实。"
           },
           "vix": {
-            "value": 21.959999084472656,
-            "date": "2026-11-30",
-            "previousClose": 23.809999465942383,
-            "previousDate": "2026-11-27",
-            "changePct": -7.76984637952618,
+            "value": 18.3799991607666,
+            "date": "2026-12-02",
+            "previousClose": 19.260000228881836,
+            "previousDate": "2026-12-01",
+            "changePct": -4.569060527816637,
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=1mo",
-            "fetchedAt": "2026-12-01T00:12:55.132282+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "use": "2026-11-30日线收盘，非12月1日实时行情",
+            "fetchedAt": "2026-12-03T00:05:13.730825+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "use": "2026-12-02日线收盘，非12月3日实时行情",
             "crossCheck": {
-              "date": "2026-11-27",
-              "value": 23.81,
+              "date": "2026-12-01",
+              "value": 19.26,
               "url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
-              "reviewedAt": "2026-12-01T00:25:18.640Z",
+              "reviewedAt": "2026-12-03T00:11:32.901Z",
               "status": "older_observation",
-              "use": "官方CSV仅至27日，不能用于确认Yahoo30日21.96收盘；保留两者原日期。"
+              "use": "官方CSV仅至1日，不能用来确认Yahoo2日18.38，保留各自观察日期。"
             }
           },
           "vxn": {
-            "value": 33.34000015258789,
-            "date": "2026-11-27",
-            "previousClose": 38.529998779296875,
-            "previousDate": "2026-11-25",
-            "changePct": -13.470020220965328,
+            "value": 27.260000228881836,
+            "date": "2026-12-01",
+            "previousClose": 30.459999084472656,
+            "previousDate": "2026-11-30",
+            "changePct": -10.50557764862855,
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVXN?interval=1d&range=1mo",
-            "fetchedAt": "2026-12-01T00:12:55.126899+00:00",
-            "reviewedAt": "2026-12-01T00:25:18.640Z",
-            "use": "2026-11-27日线收盘，非12月1日实时行情",
-            "limit": "最新有效日线仍为27日，且未取得同日官方交叉核实，不改成30日。"
+            "fetchedAt": "2026-12-03T00:05:13.121596+00:00",
+            "reviewedAt": "2026-12-03T00:11:32.901Z",
+            "use": "2026-12-01日线收盘，非12月3日实时行情",
+            "limit": "最新有效日线仍为12月1日，未取得独立官方同日确认，不能标成2日。"
           }
         },
-        "limit": "纳指、标普、VIX观察日30日，VXN仍27日；标普和VIX的30日值未取得独立官方同日确认。自动快照部分观察更旧。"
+        "limit": "纳指、标普、VIX为12月2日，VXN为1日；标普、VIX没有同日独立官方确认。自动行情快照仍较旧。"
       },
       "sourceArtifactHashes": {
+        "blackrock.txt": "455a5839c8bdb22789a1f822c3b6d4e1482014eb084590694c52199f57b8954d",
+        "htf-t-dec1.txt": "111565ffcbe32f86ced0f8febf8a9eb95125961e5b9f6447f1337a35044b2075",
+        "schwab.txt": "d30223638d6632770d0f8faaf858e8598cecfbc35de2cb0e5892e09492dfe1f6",
+        "schwab.html": "b47ce030acd8cd89bff14c075f3c2e51af51e90168e9d9f37d2197451bc1c422",
+        "gdp.html": "f318c2025ea6351600c711c75fe2c6a33b6206b59d8acaa90945f903d0568a49",
+        "blackrock_outlook.txt": "6eb3bad0500a2b3831a37062c9ec3e29b3bfb50facefb9cbda3090de29887aca",
+        "barclays.html": "29cb6c3fcc297d0a1607e1839fbaaeb8526b607cf05d542922e028e7300e4924",
+        "harvest.html": "9302ed91ed3e31473258c1bf9ccd95e2dcd7131e555c372783d62c99ed17a0f0",
+        "troweprice.html": "6e531ce6d642dc59108e1fee0a2ef3b8599c73c9e26c674d4bca34da75d296b3",
+        "gf-t-dec2.pdf": "71564e1d21e8358aa110341865f65be31b158ce0e2705a1765379db70078eb40",
+        "jpm.txt": "160b3f0a090fdd743d7c53baf626f75d1fa1ddf054b0e4cb3470806500d5f088",
+        "vanguard.html": "cae12fde6f0aee68c216bed6f5b5cda6604f9eed903f6736abbfe8153efd5c59",
+        "yahoo-spx.json": "816a92cfd7df9f856c23e5a44affc9f93150630ca5769feb365b1867d823756f",
+        "cboe_vix.csv": "486c8969771583342d9c28a0b31ea9711504277d1dde01c507b6344636768123",
+        "nasdaq.html": "40704f19165367f8a86603ac5b603ccfc736b0a09358a1554639f86c48e75a41",
+        "htf-t-dec1.pdf": "83fcf0ccd30596cfc442c0a4dcdd6f0867fc9fc4860c3fcc7f0cc0bb0d5c9a31",
+        "jpm-private-bank.html": "bdcbd64df02462272421753c5920c461093375fcecd4f56e517dabbf72225e63",
+        "web-review-evidence.json": "0896da94148ca3452d0bf1d7842e1238a7beba57f99fd0791ac85addd54c9433",
+        "quota-original-fetch.json": "3ae4420cf5f2202940b3210c87721cdb6eda1ab51209cf0fa44fad93b922ba26",
+        "quota-changes.json": "45577e83c11a1365ccee16a6bafdc8120f7816826f41f230bf7ca9fa38b49bce",
+        "vanguard.txt": "d6a34257e1d2b70dc9886c8f3a811bc74b38f09b90c11e76853b14a544afcd9c",
+        "live-before-index.html": "0c0d84eca6bafab9ee55585d9cd6f4618075983a70f6ea76ebff339942f7c9f6",
+        "yahoo-ndx.json": "136decfad7c6e2032a3dac31e3f4ae481f8725e0171d674f2b328fbdf1597bdb",
+        "harvest.txt": "c274bef71d92b4036b281f8d3f94457e746806371ce10e685f4d42fce8e56ad2",
+        "gf-t-dec2.txt": "98feff1e871f56053b022354cd7492b5ececa1783cead3cb5953a64cb12e2fd2",
+        "gdp.txt": "784e8465f4a6e84418e55ba83377ffff8b7b57f12682dc6054077a4572c4d5f2",
+        "cboe.txt": "b7e87599beb07383b5ff264ca4630040ca460b301e7c791e0caee247b5110aac",
+        "jpm.html": "ad289c05aee0beeeec9a276e357c60b5c107d7d17e50c0512c543cae49d4fd0c",
+        "primary-fetch.json": "a9992904b3944a1a9f0558377ace80af45c920ccc8bcbf46e654fd585f116f51",
+        "barclays.txt": "57a84a4b22cb56998a83f3eb2a28450637579f118533299c71df988347a04038",
+        "nyse.txt": "e7c2f9c90a0f3c40e20796292f45fbbd425531ec0ccdad3390236c6fe55c02b3",
+        "nasdaq.txt": "92283ca70259f949beaad406f93d234f53810db013ea6dcd639830579b15bb52",
+        "blackrock_outlook.html": "eb07d7b1c8170656c1f0a835abdcd4c597322da089396f9453d0030a037dd503",
+        "source-fetch.json": "3ac9da39e296af5ef6a7c7a20f8800f451049a6fd1be4b36c5e1e6189a3463a8",
+        "jpm-monthly.html": "46f3d1ef21213276ea4cd15246093de3768a50e29e840965b9f35426eef67307",
+        "blackrock.html": "ccd13f54461731aecc6e4a14b0ef61773c6d93d1e21af183a17974bbe847a962",
+        "troweprice.txt": "72b9243e12ebc4d887c91338f29cc7f1362ccf0a8faf3575ccffe80965c449ec",
+        "jpm-private-bank.txt": "6c61c0f85a70913472d1acfb1b901054299170eb01638dfadbd2562c0ab6d6f4",
+        "latest-holdings-review.json": "261d1e77932a762f198aacd4974f72f9090ea629382eaca8f1c74c8cc386902d",
+        "yahoo-vix.json": "3605dd38a07cb50b1bd61fa90a950944e391ea336eb1046d4ad7535905786ac9",
+        "cboe.html": "36e7ad214e729ac6f2068c36947d52793c82803a32f149418073a1fe29ff3dfc",
+        "primary-output.json": "6a6f9a7de22871f58a277775e2986ab9b4459f652f9c9df4beb5839073d21fc6",
+        "nyse.html": "1ab39d99722f673320ad192101678c1d6d1c40b9f8cdd26cbcac6c1bc4057dfd",
+        "pce.txt": "6c2eb8b05dd8c1a17c328ed08b72980d186b16657d26af9b3d88565bf5a5978e",
+        "yahoo-vxn.json": "851d549bbbc8eeebdbc1667e6828ea4d0226a6654e289b683533bcaa5af0ffeb",
+        "pce.html": "8d29dc4e0f12956721e36e30306167c0ce8f6764693ac2da7ab73c37cb888725",
+        "additional-fetch.json": "b9628651fdf6dcc0faca88f2fa81d325a39b0f75ec7f35fc8be5637f243752d5"
+      },
+      "thresholdReview": {
+        "date": "2026-12-02",
+        "previousPublishedObservationDate": "2026-11-30",
+        "previousDrawdownPct": -13.320415220695548,
+        "drawdownPct": -12.352837810399397,
+        "referencePeak": 31224.69,
+        "previousBand": "10–15%",
+        "currentBand": "10–15%",
+        "crossed20Pct": false,
+        "changedSincePreviousBrief": false,
+        "priceChanged": true,
+        "bandChanged": false,
+        "action": "仍在相同回撤区间，没有新的阈值穿越；参考高点不是承诺恢复目标。"
+      },
+      "priorSourceArtifactHashes": {
         "blackrock.txt": "5fd63d0429bddb105cdd5f6b00e5ba278d0ab0c11612a28af9865fe498e40d97",
         "cboe-new.txt": "b7e87599beb07383b5ff264ca4630040ca460b301e7c791e0caee247b5110aac",
         "schwab.txt": "fcb1cdec751907393f637ad9a4baa6b2d0a72604166ee9f9dbd403f1f060b807",
@@ -3930,69 +4893,9 @@ window.investmentResearch = {
         "pce.html": "0ee89334eb29d29528cca95fdcdd513c581872b896d2df37c18d9592eb301419",
         "additional-fetch.json": "4f9767166881431e0cf6091fc493c44b169608d4e25454aba1013088ea7799b2"
       },
-      "thresholdReview": {
-        "date": "2026-11-30",
-        "previousPublishedObservationDate": "2026-11-27",
-        "previousDrawdownPct": -14.406225890473213,
-        "drawdownPct": -13.320415220695548,
-        "referencePeak": 31224.69,
-        "previousBand": "10–15%",
-        "currentBand": "10–15%",
-        "crossed20Pct": false,
-        "changedSincePreviousBrief": false,
-        "priceChanged": true,
-        "bandChanged": false,
-        "action": "新收盘仍在相同回撤区间，不触发重复阈值提醒；参考高点不是承诺的恢复目标。"
-      },
-      "priorSourceArtifactHashes": {
-        "blackrock.txt": "dcb1c0287b98e52ee5735846340205e236003c08fd1606cbfbe8cc6a46c317f3",
-        "dacheng.txt": "9de989a25909928994ff27711a1ae3cf84860eca2638bb05972bb37d78d91e3f",
-        "schwab.txt": "6f9251acc0fb78bce3749814a88f57de99866a05ef89b92722c20afd2f4fecfc",
-        "schwab.html": "5cd4d1826f341f8346c9c85ce4edc0b671d07298ee3f38e209762d8da7613ec2",
-        "gdp.html": "7c89a761bd78a144520f67dcb2ef2f89d2258ddc23c29fb4d9d36b9e9495bf4a",
-        "barclays.html": "29cb6c3fcc297d0a1607e1839fbaaeb8526b607cf05d542922e028e7300e4924",
-        "harvest.html": "9302ed91ed3e31473258c1bf9ccd95e2dcd7131e555c372783d62c99ed17a0f0",
-        "troweprice.html": "01ed348ac554e3b9d5f6584e8e12c599e12aa69af64041bea8f7d97983f36040",
-        "jpm.txt": "facfd65d6e83f3ae0889eb1ad929ffa6011260e831fef5db88a52c657a4c9ce8",
-        "guangfa.pdf": "47b57340e088fb3fdf3635ec54eff2162b887cd5e2a15d9e8afeb5725c0fac4f",
-        "vanguard.html": "7fde9310ed9e2e342f5d090a231ef0b3461a20062a21ad2a6b934ba29fa5aab8",
-        "yahoo-spx.json": "fc369dbebf9af904b6c166a40b8c5fa52b90dc5798e4513ca567670eaa2308dc",
-        "cboe_vix.csv": "10a4decca1103ab5028c2d0b66af6b20216db9e274610c871438712c086070d7",
-        "nasdaq.html": "b65d297e67d5d8a210a047a75f83e18d1d254acc70888cf71e4caacf49e30099",
-        "dacheng.pdf": "d23ebe3b065a17a990c95e6d8f3d101b02cc1ecc04506e150a6fc1d503151a9c",
-        "jpm-private-bank.html": "0f0cd8522b9848af848b1ac36f1e46c31d7dfa5b4a2ff00503835050a9700dbd",
-        "guangfa.txt": "7c3687a6aecea2798e62f3c105c40d244d9d58a8e837303ed1c4fee8629060e3",
-        "vanguard.txt": "d6a34257e1d2b70dc9886c8f3a811bc74b38f09b90c11e76853b14a544afcd9c",
-        "live-before-index.html": "8b543a3b3c31c27a79b1d8d36a23cbc7a89de44abcc92545cf06c7246fa2d836",
-        "yahoo-ndx.json": "b0b894b5b8f7bada3dde7965ce18df434d38653ad7cc24e8571941ee17fae008",
-        "harvest.txt": "c274bef71d92b4036b281f8d3f94457e746806371ce10e685f4d42fce8e56ad2",
-        "gdp.txt": "4df089b2f4854b8d78aaf58f8ff8e2e60a945cd44355695b16ed1ec92f2675da",
-        "cboe.txt": "8748ad45d43e1aa10bfb6dfdfc313d7111930cb0dd9082615f737050b438fa06",
-        "jpm.html": "0e87f8af814e2ac637085b91d96e6cc7245eb1115995227901c94f042310ea95",
-        "primary-fetch.json": "33be8d269d6c9c11dc617280c6a3ed117357e42af182caf6ec3e272bd2187a38",
-        "jianxin.pdf": "5bbe8186e9aae578281eec66f77fd310b5ea828a7b44cae9d4ae02cdce8d9fbe",
-        "guofu.pdf": "d72f563483ca43be4093e718dcb62bd9846742de734376720ec8a42083b11322",
-        "pdf-fetch.json": "cc440e05e593f5172830a28ab3d167397afcfa3cf8d034dd76e9406f7fd453f3",
-        "barclays.txt": "57a84a4b22cb56998a83f3eb2a28450637579f118533299c71df988347a04038",
-        "nyse.txt": "e7c2f9c90a0f3c40e20796292f45fbbd425531ec0ccdad3390236c6fe55c02b3",
-        "nasdaq.txt": "a03f972771cb1a44d8a37d3999f329563f25de55aa0f33da3548b00e27e6c56f",
-        "source-fetch.json": "26143ce6a19959b501d5e166e4cd2899a37d612190ea82f2b51911a123398b94",
-        "jianxin.txt": "c0107a201f6ec997f88ac7362fd7156e37796383e55bc4e30add489637fb880f",
-        "blackrock.html": "9da0080193bea83fd602dcca8ccefd791003ddb9796b7326b1f044d9d668eb28",
-        "guofu.txt": "21344d84760dc03c18466565d4a75f52f1239a473f4f184db2dbb15b4fe2313b",
-        "troweprice.txt": "72b9243e12ebc4d887c91338f29cc7f1362ccf0a8faf3575ccffe80965c449ec",
-        "jpm-private-bank.txt": "6c61c0f85a70913472d1acfb1b901054299170eb01638dfadbd2562c0ab6d6f4",
-        "latest-holdings-review.json": "b69583415fd4064f98f67fe349e4d6d6615f6d9eb2938834475dd6566f1863d1",
-        "yahoo-vix.json": "b2c7891ead19f19d5eb9d05895046aadfdcff32c24670ba774db87163485244e",
-        "cboe.html": "6fcba963f3a41c828a52f9f144d48a38cef00745d0eaf15182582efb173d09d8",
-        "nyse.html": "8f213c85de7fc30cf98625535e225f7103f2fe0ae4a910640301ee8023e3ee57",
-        "primary-fetch-output.json": "27b563653e7b8d7aab6eaedb6aed5a6f777df003137ca81c5c4792ece19cbe42",
-        "pce.txt": "596b573c96f491a5623cd77125179c84d5824d5920cfdc5815c2de02b6bd667b",
-        "yahoo-vxn.json": "4f31eb49ace48d918313cf95b8a40f1dc69153bdfdfcdf39496080be1b3aaf9a",
-        "pce.html": "0ee89334eb29d29528cca95fdcdd513c581872b896d2df37c18d9592eb301419"
-      },
       "reviewCoverage": {
         "rereadSourceIds": [
+          "blackrock",
           "jpm",
           "vanguard",
           "troweprice",
@@ -4000,25 +4903,22 @@ window.investmentResearch = {
           "schwab"
         ],
         "retainedSourceIds": [
-          "blackrock",
-          "barclays",
           "harvest",
+          "barclays",
           "jpm-private-bank"
         ],
         "expiredSourceIds": [
-          "blackrock",
-          "jpm",
           "harvest",
           "jpm-private-bank"
         ],
-        "note": "5篇实际重读，其中CBOE、嘉信为新一期；贝莱德只读到预告，未把旧文核读日向后移。另3篇保留原核读日。"
+        "note": "实际重读6篇；贝莱德、摩根资管、嘉信替换为新文章。其余3篇未重读，保留原日期。"
       },
       "latestReviewedHoldings": {
         "version": "alipay-ipad-20261128-workbook-v1",
         "asOf": "2026-11-28",
         "sourceLabel": "支付宝投资以来数据-2026-11-28.xlsx",
         "sourceSha256": "5ba63df67dd124526bf6776deafe34ee5a978f09edd871be913de16a53fc1c20",
-        "readAt": "2026-12-01T00:18:27.510526+00:00",
+        "readAt": "2026-12-03T00:05:19.063836+00:00",
         "positionCount": 56,
         "fundValue": 377630.36,
         "cashFundValue": 53559.16,
@@ -4093,7 +4993,7 @@ window.investmentResearch = {
         "bondFundValue": 305265.83,
         "syncStatus": "research_context_only_not_imported",
         "holdingValueIsTodayBalance": false,
-        "reviewedAt": "2026-12-01T00:25:18.640Z"
+        "reviewedAt": "2026-12-03T00:11:32.901Z"
       },
       "holdingsSync": {
         "status": "pending",
