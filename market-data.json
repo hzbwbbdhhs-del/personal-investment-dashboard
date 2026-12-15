@@ -1,23 +1,19 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-14T21:51:39.544Z",
-  "checkedAt": "2026-12-14T21:51:38.110Z",
+  "updatedAt": "2026-12-15T15:51:59.366Z",
+  "checkedAt": "2026-12-15T15:51:58.180Z",
   "checkStatus": "success",
   "market": {
     "NDX": {
       "label": "纳斯达克100",
-      "value": 26312.85,
-      "changePct": 1.2807100198151493,
-      "drawdownPct": -15.730628550675762,
+      "value": 25951.63,
+      "changePct": -1.3727893405693323,
+      "drawdownPct": -16.88746949929686,
       "peak": 31224.69,
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-14",
       "source": "FRED公开CSV:NASDAQ100",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 29644.17
-        },
         {
           "date": "2026-09-21",
           "value": 30482.35
@@ -253,10 +249,14 @@
         {
           "date": "2026-12-11",
           "value": 26312.85
+        },
+        {
+          "date": "2026-12-14",
+          "value": 25951.63
         }
       ],
       "historyStart": "1986-01-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "SPX": {
@@ -511,23 +511,19 @@
         }
       ],
       "historyStart": "2016-12-12",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "VIX": {
       "label": "VIX",
-      "value": 23.25,
-      "changePct": -11.361036980556616,
-      "drawdownPct": -71.88293626798887,
+      "value": 24.61,
+      "changePct": 5.849462365591395,
+      "drawdownPct": -70.23823920667553,
       "peak": 82.69,
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-14",
       "source": "FRED公开CSV:VIXCLS",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 14.87
-        },
         {
           "date": "2026-09-22",
           "value": 14.21
@@ -763,26 +759,26 @@
         {
           "date": "2026-12-11",
           "value": 23.25
+        },
+        {
+          "date": "2026-12-14",
+          "value": 24.61
         }
       ],
       "historyStart": "1990-01-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "VXN": {
       "label": "VXN",
-      "value": 31.02,
-      "changePct": -9.138840070298773,
-      "drawdownPct": -61.532738095238095,
+      "value": 31.72,
+      "changePct": 2.256608639587361,
+      "drawdownPct": -60.66468253968254,
       "peak": 80.64,
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-14",
       "source": "FRED公开CSV:VXNCLS",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-09-18",
-          "value": 19.29
-        },
         {
           "date": "2026-09-21",
           "value": 20.39
@@ -1018,10 +1014,14 @@
         {
           "date": "2026-12-11",
           "value": 31.02
+        },
+        {
+          "date": "2026-12-14",
+          "value": 31.72
         }
       ],
       "historyStart": "2001-02-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "US10Y": {
@@ -1276,7 +1276,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "USDCNY": {
@@ -1531,7 +1531,7 @@
         }
       ],
       "historyStart": "1981-01-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     }
   },
@@ -1788,7 +1788,7 @@
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "CPI": {
@@ -2043,7 +2043,7 @@
         }
       ],
       "historyStart": "1947-01-01",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "PCE": {
@@ -2298,7 +2298,7 @@
         }
       ],
       "historyStart": "1959-01-01",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "UNRATE": {
@@ -2553,7 +2553,7 @@
         }
       ],
       "historyStart": "1948-01-01",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "PAYEMS": {
@@ -2808,7 +2808,7 @@
         }
       ],
       "historyStart": "1939-01-01",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     },
     "US10Y": {
@@ -3063,7 +3063,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-14T21:51:38.110Z",
+      "lastSuccessAt": "2026-12-15T15:51:58.180Z",
       "refreshStatus": "success"
     }
   },
@@ -3073,12 +3073,12 @@
     "label": "加倍",
     "action": "按计划加倍，仍分批执行",
     "color": "coral",
-    "drawdownPct": -15.730628550675762,
+    "drawdownPct": -16.88746949929686,
     "reasons": [
-      "NDX 从数据区间高点回撤 15.73%",
-      "VXN 31.02，高于 30 阈值"
+      "NDX 从数据区间高点回撤 16.89%",
+      "VXN 31.72，高于 30 阈值"
     ],
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-14"
   },
   "refreshSeconds": 1800,
   "source": "FRED公开CSV（无API Key）"
