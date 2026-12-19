@@ -1,7 +1,7 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-19T20:43:19.391Z",
-  "checkedAt": "2026-12-19T20:43:18.022Z",
+  "updatedAt": "2026-12-19T23:39:22.553Z",
+  "checkedAt": "2026-12-19T23:39:21.600Z",
   "checkStatus": "partial",
   "market": {
     "NDX": {
@@ -256,7 +256,7 @@
         }
       ],
       "historyStart": "1986-01-02",
-      "lastSuccessAt": "2026-12-19T20:43:18.022Z",
+      "lastSuccessAt": "2026-12-19T23:39:21.600Z",
       "refreshStatus": "success"
     },
     "SPX": {
@@ -512,7 +512,7 @@
       ],
       "historyStart": "2016-12-19",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "VIX": {
       "label": "VIX",
@@ -767,7 +767,7 @@
       ],
       "historyStart": "1990-01-02",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "VXN": {
       "label": "VXN",
@@ -1277,7 +1277,7 @@
       ],
       "historyStart": "1962-01-02",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "USDCNY": {
       "label": "USD/CNY",
@@ -1532,7 +1532,7 @@
       ],
       "historyStart": "1981-01-02",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     }
   },
   "macro": {
@@ -1788,7 +1788,7 @@
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-19T20:43:18.022Z",
+      "lastSuccessAt": "2026-12-19T23:39:21.600Z",
       "refreshStatus": "success"
     },
     "CPI": {
@@ -2299,7 +2299,7 @@
       ],
       "historyStart": "1959-01-01",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "UNRATE": {
       "label": "失业率",
@@ -2554,7 +2554,7 @@
       ],
       "historyStart": "1948-01-01",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "PAYEMS": {
       "label": "非农就业",
@@ -2809,7 +2809,7 @@
       ],
       "historyStart": "1939-01-01",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "US10Y": {
       "label": "美国10年期国债收益率",
@@ -3064,7 +3064,7 @@
       ],
       "historyStart": "1962-01-02",
       "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     }
   },
   "temperature": {
