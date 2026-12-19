@@ -1,8 +1,8 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-18T22:56:30.857Z",
-  "checkedAt": "2026-12-18T22:56:30.527Z",
-  "checkStatus": "partial",
+  "updatedAt": "2026-12-19T01:50:02.209Z",
+  "checkedAt": "2026-12-19T01:50:01.335Z",
+  "checkStatus": "success",
   "market": {
     "NDX": {
       "label": "纳斯达克100",
@@ -256,7 +256,7 @@
         }
       ],
       "historyStart": "1986-01-02",
-      "lastSuccessAt": "2026-12-18T22:56:30.527Z",
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
       "refreshStatus": "success"
     },
     "SPX": {
@@ -511,8 +511,8 @@
         }
       ],
       "historyStart": "2016-12-19",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "VIX": {
       "label": "VIX",
@@ -766,8 +766,8 @@
         }
       ],
       "historyStart": "1990-01-02",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "VXN": {
       "label": "VXN",
@@ -1021,23 +1021,19 @@
         }
       ],
       "historyStart": "2001-02-02",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "US10Y": {
       "label": "美国10年期国债收益率",
-      "value": 4.9,
-      "changePct": 1.2396694214876136,
-      "drawdownPct": -69.06565656565657,
+      "value": 4.99,
+      "changePct": 1.8367346938775482,
+      "drawdownPct": -68.49747474747474,
       "peak": 15.84,
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "source": "FRED公开CSV:DGS10",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 4.96
-        },
         {
           "date": "2026-09-22",
           "value": 4.96
@@ -1273,11 +1269,15 @@
         {
           "date": "2026-12-16",
           "value": 4.9
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.99
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "USDCNY": {
       "label": "USD/CNY",
@@ -1531,8 +1531,8 @@
         }
       ],
       "historyStart": "1981-01-02",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     }
   },
   "macro": {
@@ -1542,14 +1542,10 @@
       "changePct": 0,
       "drawdownPct": -81.48479427549195,
       "peak": 22.36,
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "source": "FRED公开CSV:DFF",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-10-18",
-          "value": 3.88
-        },
         {
           "date": "2026-10-19",
           "value": 3.88
@@ -1785,11 +1781,15 @@
         {
           "date": "2026-12-16",
           "value": 4.14
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.14
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "CPI": {
       "label": "CPI",
@@ -2043,8 +2043,8 @@
         }
       ],
       "historyStart": "1947-01-01",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "PCE": {
       "label": "PCE",
@@ -2298,8 +2298,8 @@
         }
       ],
       "historyStart": "1959-01-01",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "UNRATE": {
       "label": "失业率",
@@ -2553,8 +2553,8 @@
         }
       ],
       "historyStart": "1948-01-01",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "PAYEMS": {
       "label": "非农就业",
@@ -2808,23 +2808,19 @@
         }
       ],
       "historyStart": "1939-01-01",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     },
     "US10Y": {
       "label": "美国10年期国债收益率",
-      "value": 4.9,
-      "changePct": 1.2396694214876136,
-      "drawdownPct": -69.06565656565657,
+      "value": 4.99,
+      "changePct": 1.8367346938775482,
+      "drawdownPct": -68.49747474747474,
       "peak": 15.84,
-      "updatedAt": "2026-12-16",
+      "updatedAt": "2026-12-17",
       "source": "FRED公开CSV:DGS10",
       "status": "daily",
       "history": [
-        {
-          "date": "2026-09-21",
-          "value": 4.96
-        },
         {
           "date": "2026-09-22",
           "value": 4.96
@@ -3060,11 +3056,15 @@
         {
           "date": "2026-12-16",
           "value": 4.9
+        },
+        {
+          "date": "2026-12-17",
+          "value": 4.99
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-18T19:22:25.023Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-19T01:50:01.335Z",
+      "refreshStatus": "success"
     }
   },
   "temperature": {
