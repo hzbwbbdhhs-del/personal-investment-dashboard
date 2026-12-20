@@ -1,7 +1,7 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-20T08:53:16.467Z",
-  "checkedAt": "2026-12-20T08:53:15.748Z",
+  "updatedAt": "2026-12-20T14:58:19.033Z",
+  "checkedAt": "2026-12-20T14:58:18.629Z",
   "checkStatus": "partial",
   "market": {
     "NDX": {
@@ -256,8 +256,8 @@
         }
       ],
       "historyStart": "1986-01-02",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
+      "refreshStatus": "success"
     },
     "SPX": {
       "label": "标普500",
@@ -511,8 +511,8 @@
         }
       ],
       "historyStart": "2016-12-19",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
+      "refreshStatus": "success"
     },
     "VIX": {
       "label": "VIX",
@@ -766,8 +766,8 @@
         }
       ],
       "historyStart": "1990-01-02",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
+      "refreshStatus": "success"
     },
     "VXN": {
       "label": "VXN",
@@ -1276,7 +1276,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     },
     "USDCNY": {
@@ -1531,7 +1531,7 @@
         }
       ],
       "historyStart": "1981-01-02",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     }
   },
@@ -1788,7 +1788,7 @@
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     },
     "CPI": {
@@ -2043,7 +2043,7 @@
         }
       ],
       "historyStart": "1947-01-01",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     },
     "PCE": {
@@ -2298,7 +2298,7 @@
         }
       ],
       "historyStart": "1959-01-01",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     },
     "UNRATE": {
@@ -2554,7 +2554,7 @@
       ],
       "historyStart": "1948-01-01",
       "lastSuccessAt": "2026-12-20T08:53:15.748Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "PAYEMS": {
       "label": "非农就业",
@@ -2808,8 +2808,8 @@
         }
       ],
       "historyStart": "1939-01-01",
-      "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
+      "refreshStatus": "success"
     },
     "US10Y": {
       "label": "美国10年期国债收益率",
@@ -3063,12 +3063,12 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "lastSuccessAt": "2026-12-20T14:58:18.629Z",
       "refreshStatus": "success"
     }
   },
   "temperature": {
-    "status": "stale",
+    "status": "daily",
     "band": 2,
     "label": "提高",
     "action": "提高投入，但分批执行",
