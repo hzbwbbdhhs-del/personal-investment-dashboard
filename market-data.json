@@ -1,7 +1,7 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-20T02:53:24.200Z",
-  "checkedAt": "2026-12-20T02:53:23.273Z",
+  "updatedAt": "2026-12-20T08:53:16.467Z",
+  "checkedAt": "2026-12-20T08:53:15.748Z",
   "checkStatus": "partial",
   "market": {
     "NDX": {
@@ -257,7 +257,7 @@
       ],
       "historyStart": "1986-01-02",
       "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "SPX": {
       "label": "标普500",
@@ -512,7 +512,7 @@
       ],
       "historyStart": "2016-12-19",
       "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "VIX": {
       "label": "VIX",
@@ -767,7 +767,7 @@
       ],
       "historyStart": "1990-01-02",
       "lastSuccessAt": "2026-12-20T02:53:23.273Z",
-      "refreshStatus": "success"
+      "refreshStatus": "failed"
     },
     "VXN": {
       "label": "VXN",
@@ -1276,7 +1276,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
       "refreshStatus": "success"
     },
     "USDCNY": {
@@ -1531,8 +1531,8 @@
         }
       ],
       "historyStart": "1981-01-02",
-      "lastSuccessAt": "2026-12-19T20:43:18.022Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "refreshStatus": "success"
     }
   },
   "macro": {
@@ -1788,8 +1788,8 @@
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-19T23:39:21.600Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "refreshStatus": "success"
     },
     "CPI": {
       "label": "CPI",
@@ -2043,8 +2043,8 @@
         }
       ],
       "historyStart": "1947-01-01",
-      "lastSuccessAt": "2026-12-19T13:26:57.377Z",
-      "refreshStatus": "failed"
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
+      "refreshStatus": "success"
     },
     "PCE": {
       "label": "PCE",
@@ -2298,7 +2298,7 @@
         }
       ],
       "historyStart": "1959-01-01",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
       "refreshStatus": "success"
     },
     "UNRATE": {
@@ -2553,7 +2553,7 @@
         }
       ],
       "historyStart": "1948-01-01",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
       "refreshStatus": "success"
     },
     "PAYEMS": {
@@ -3063,12 +3063,12 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-20T02:53:23.273Z",
+      "lastSuccessAt": "2026-12-20T08:53:15.748Z",
       "refreshStatus": "success"
     }
   },
   "temperature": {
-    "status": "daily",
+    "status": "stale",
     "band": 2,
     "label": "提高",
     "action": "提高投入，但分批执行",
