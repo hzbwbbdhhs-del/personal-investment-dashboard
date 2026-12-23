@@ -1,7 +1,7 @@
 {
   "status": "daily",
-  "updatedAt": "2026-12-23T06:46:19.942Z",
-  "checkedAt": "2026-12-23T06:46:19.175Z",
+  "updatedAt": "2026-12-23T14:30:58.832Z",
+  "checkedAt": "2026-12-23T14:30:58.237Z",
   "checkStatus": "success",
   "market": {
     "NDX": {
@@ -256,7 +256,7 @@
         }
       ],
       "historyStart": "1986-01-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "SPX": {
@@ -511,7 +511,7 @@
         }
       ],
       "historyStart": "2016-12-23",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "VIX": {
@@ -766,7 +766,7 @@
         }
       ],
       "historyStart": "1990-01-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "VXN": {
@@ -1021,7 +1021,7 @@
         }
       ],
       "historyStart": "2001-02-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "US10Y": {
@@ -1276,7 +1276,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "USDCNY": {
@@ -1531,7 +1531,7 @@
         }
       ],
       "historyStart": "1981-01-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     }
   },
@@ -1788,7 +1788,7 @@
         }
       ],
       "historyStart": "1954-07-01",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "CPI": {
@@ -2043,23 +2043,19 @@
         }
       ],
       "historyStart": "1947-01-01",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "PCE": {
       "label": "PCE",
-      "value": 132.703,
-      "changePct": 0.31750111503368983,
+      "value": 132.847,
+      "changePct": 0.05573422307247127,
       "drawdownPct": 0,
-      "peak": 132.703,
-      "updatedAt": "2026-10-01",
+      "peak": 132.847,
+      "updatedAt": "2026-11-01",
       "source": "FRED公开CSV:PCEPI",
       "status": "daily",
       "history": [
-        {
-          "date": "2021-11-01",
-          "value": 111.435
-        },
         {
           "date": "2021-12-01",
           "value": 112.088
@@ -2282,23 +2278,27 @@
         },
         {
           "date": "2026-07-01",
-          "value": 131.185
+          "value": 131.191
         },
         {
           "date": "2026-08-01",
-          "value": 131.625
+          "value": 131.635
         },
         {
           "date": "2026-09-01",
-          "value": 132.283
+          "value": 132.327
         },
         {
           "date": "2026-10-01",
-          "value": 132.703
+          "value": 132.773
+        },
+        {
+          "date": "2026-11-01",
+          "value": 132.847
         }
       ],
       "historyStart": "1959-01-01",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "UNRATE": {
@@ -2553,7 +2553,7 @@
         }
       ],
       "historyStart": "1948-01-01",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "PAYEMS": {
@@ -2808,7 +2808,7 @@
         }
       ],
       "historyStart": "1939-01-01",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     },
     "US10Y": {
@@ -3063,7 +3063,7 @@
         }
       ],
       "historyStart": "1962-01-02",
-      "lastSuccessAt": "2026-12-23T06:46:19.175Z",
+      "lastSuccessAt": "2026-12-23T14:30:58.237Z",
       "refreshStatus": "success"
     }
   },
