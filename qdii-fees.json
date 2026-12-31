@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T07:00:48.574Z",
+  "checkedAt": "2026-12-31T07:05:00.514Z",
   "funds": {
     "160213": {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
-      "checkedAt": "2026-12-30T07:00:44.147Z",
+      "checkedAt": "2026-12-31T07:04:57.150Z",
       "documentDate": "2026-09-21",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202609211829696259_1.pdf",
       "title": "国泰纳斯达克100指数证券投资基金基金产品资料概要更新",
@@ -20,6 +20,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 4.15,
+          "accumulated": 10.45
+        },
         {
           "date": "2026-12-28",
           "value": 4.176,
@@ -41,9 +46,9 @@
           "accumulated": 10.472
         },
         {
-          "date": "2026-12-22",
-          "value": 4.121,
-          "accumulated": 10.421
+          "date": "2025-12-29",
+          "value": 4.018,
+          "accumulated": 10.318
         },
         {
           "date": "2025-12-26",
@@ -96,28 +101,33 @@
           "accumulated": 10.259
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:45.320Z",
+      "navCheckedAt": "2026-12-31T07:04:58.706Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=160213&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=160213&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=160213&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "161125": {
       "code": "161125",
       "name": "易方达标普500指数人民币A",
-      "checkedAt": "2026-12-30T07:00:44.148Z",
-      "documentDate": "2026-11-18",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611181831804841_1.pdf",
+      "checkedAt": "2026-12-31T07:04:57.150Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833424166_1.pdf",
       "title": "易方达标普500指数证券投资基金(LOF)(易方达标普500指数(QDII-LOF)A(美元现汇份额))基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=161125&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 1.02,
       "managementPct": 0.8,
       "custodyPct": 0.2,
       "salesPct": null,
-      "status": "needs-review",
-      "warning": "有晚于概要的费率公告，暂不排名",
+      "status": "available",
+      "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 3.0094,
+          "accumulated": 3.0094
+        },
         {
           "date": "2026-12-28",
           "value": 3.0199,
@@ -139,9 +149,9 @@
           "accumulated": 3.007
         },
         {
-          "date": "2026-12-22",
-          "value": 2.9828,
-          "accumulated": 2.9828
+          "date": "2025-12-29",
+          "value": 2.9439,
+          "accumulated": 2.9439
         },
         {
           "date": "2025-12-26",
@@ -194,28 +204,33 @@
           "accumulated": 2.9205
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:45.479Z",
+      "navCheckedAt": "2026-12-31T07:04:58.359Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161125&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161125&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161125&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "161130": {
       "code": "161130",
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "checkedAt": "2026-12-30T07:00:44.148Z",
-      "documentDate": "2026-10-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202610291831184929_1.pdf",
+      "checkedAt": "2026-12-31T07:04:58.706Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612301833405868_1.pdf",
       "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)(易方达纳斯达克100ETF联接(QDII-LOF)A(人民币份额))基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=161130&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.61,
       "managementPct": 0.5,
       "custodyPct": 0.1,
       "salesPct": null,
-      "status": "needs-review",
-      "warning": "有晚于概要的费率公告，暂不排名",
+      "status": "available",
+      "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 4.1693,
+          "accumulated": 4.1693
+        },
         {
           "date": "2026-12-28",
           "value": 4.1942,
@@ -237,9 +252,9 @@
           "accumulated": 4.1889
         },
         {
-          "date": "2026-12-22",
-          "value": 4.1398,
-          "accumulated": 4.1398
+          "date": "2025-12-29",
+          "value": 3.998,
+          "accumulated": 3.998
         },
         {
           "date": "2025-12-26",
@@ -292,17 +307,17 @@
           "accumulated": 3.9484
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:45.716Z",
+      "navCheckedAt": "2026-12-31T07:05:00.513Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161130&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161130&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=161130&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "270042": {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "checkedAt": "2026-12-30T07:00:44.148Z",
-      "documentDate": "2026-11-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611301832179072_1.pdf",
-      "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(广发纳指100ETF联接(QDII)人民币A)基金产品资料概要更新",
+      "checkedAt": "2026-12-31T07:04:58.706Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833435910_1.pdf",
+      "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(广发纳指100ETF联接(QDII)美元A)基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=270042&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 1,
       "managementPct": 0.8,
@@ -314,6 +329,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 7.5619,
+          "accumulated": 7.8319
+        },
         {
           "date": "2026-12-28",
           "value": 7.6098,
@@ -335,9 +355,9 @@
           "accumulated": 7.8719
         },
         {
-          "date": "2026-12-22",
-          "value": 7.5082,
-          "accumulated": 7.7782
+          "date": "2025-12-29",
+          "value": 7.4014,
+          "accumulated": 7.6714
         },
         {
           "date": "2025-12-26",
@@ -390,14 +410,14 @@
           "accumulated": 7.5684
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:47.045Z",
+      "navCheckedAt": "2026-12-31T07:04:59.781Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=270042&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=270042&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=270042&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "539001": {
       "code": "539001",
       "name": "建信纳斯达克100指数(QDII)A人民币",
-      "checkedAt": "2026-12-30T07:00:47.045Z",
+      "checkedAt": "2026-12-31T07:04:58.706Z",
       "documentDate": "2026-08-04",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202608041827607526_1.pdf",
       "title": "建信纳斯达克100指数型证券投资基金(QDII)(A类份额美元现汇)基金产品资料概要更新",
@@ -412,6 +432,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 3.2279,
+          "accumulated": 3.2279
+        },
         {
           "date": "2026-12-28",
           "value": 3.2465,
@@ -433,9 +458,9 @@
           "accumulated": 3.2153
         },
         {
-          "date": "2026-12-21",
-          "value": 3.2521,
-          "accumulated": 3.2521
+          "date": "2025-12-29",
+          "value": 3.1374,
+          "accumulated": 3.1374
         },
         {
           "date": "2025-12-26",
@@ -483,16 +508,16 @@
           "accumulated": 3.0951
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:48.574Z",
+      "navCheckedAt": "2026-12-31T07:04:59.816Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=539001&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=539001&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=539001&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "000834": {
       "code": "000834",
       "name": "大成纳斯达克100ETF联接(QDII)A",
       "status": "unverified",
       "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:00.625Z"
+      "lastAttemptAt": "2026-12-31T07:04:25.214Z"
     },
     "006075": {
       "code": "006075",
@@ -506,10 +531,12 @@
       "managementPct": 0.6,
       "custodyPct": 0.2,
       "salesPct": 0.35,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navError": "fetch failed",
+      "error": "fetch failed",
+      "lastAttemptAt": "2026-12-31T07:04:25.246Z"
     },
     "006479": {
       "code": "006479",
@@ -528,12 +555,12 @@
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navError": "fetch failed",
       "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:00.656Z"
+      "lastAttemptAt": "2026-12-31T07:04:25.247Z"
     },
     "007721": {
       "code": "007721",
       "name": "天弘标普500发起(QDII-FOF)A",
-      "checkedAt": "2026-12-27T06:18:46.005Z",
+      "checkedAt": "2026-12-31T07:04:25.248Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823874238_1.pdf",
       "title": "天弘标普500发起式证券投资基金(QDII-FOF)(A类份额)基金产品资料概要(更新)",
@@ -542,103 +569,15 @@
       "managementPct": 0.6,
       "custodyPct": 0.2,
       "salesPct": null,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navDistributionChanged": false,
-      "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
-      "nav": [
-        {
-          "date": "2026-12-24",
-          "value": 2.1683,
-          "accumulated": 2.1683
-        },
-        {
-          "date": "2026-12-23",
-          "value": 2.1538,
-          "accumulated": 2.1538
-        },
-        {
-          "date": "2026-12-22",
-          "value": 2.1383,
-          "accumulated": 2.1383
-        },
-        {
-          "date": "2026-12-21",
-          "value": 2.1471,
-          "accumulated": 2.1471
-        },
-        {
-          "date": "2026-12-18",
-          "value": 2.1355,
-          "accumulated": 2.1355
-        },
-        {
-          "date": "2025-12-24",
-          "value": 2.1268,
-          "accumulated": 2.1268
-        },
-        {
-          "date": "2025-12-23",
-          "value": 2.1218,
-          "accumulated": 2.1218
-        },
-        {
-          "date": "2025-12-22",
-          "value": 2.1146,
-          "accumulated": 2.1146
-        },
-        {
-          "date": "2025-12-19",
-          "value": 2.102,
-          "accumulated": 2.102
-        },
-        {
-          "date": "2025-12-18",
-          "value": 2.0872,
-          "accumulated": 2.0872
-        },
-        {
-          "date": "2025-12-17",
-          "value": 2.0718,
-          "accumulated": 2.0718
-        },
-        {
-          "date": "2025-12-16",
-          "value": 2.0928,
-          "accumulated": 2.0928
-        },
-        {
-          "date": "2025-12-15",
-          "value": 2.1006,
-          "accumulated": 2.1006
-        },
-        {
-          "date": "2025-12-12",
-          "value": 2.1025,
-          "accumulated": 2.1025
-        },
-        {
-          "date": "2025-12-11",
-          "value": 2.124,
-          "accumulated": 2.124
-        },
-        {
-          "date": "2025-12-10",
-          "value": 2.1212,
-          "accumulated": 2.1212
-        }
-      ],
-      "navCheckedAt": "2026-12-27T06:18:48.609Z",
-      "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=007721&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=007721&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:00.657Z"
+      "navError": "fetch failed"
     },
     "007722": {
       "code": "007722",
       "name": "天弘标普500发起(QDII-FOF)C",
-      "checkedAt": "2026-12-28T07:13:24.396Z",
+      "checkedAt": "2026-12-31T07:04:27.579Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823874169_1.pdf",
       "title": "天弘标普500发起式证券投资基金(QDII-FOF)(C类份额)基金产品资料概要(更新)",
@@ -647,12 +586,27 @@
       "managementPct": 0.6,
       "custodyPct": 0.2,
       "salesPct": 0.25,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1161,
+          "accumulated": 2.1161
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.1221,
+          "accumulated": 2.1221
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.1254,
+          "accumulated": 2.1254
+        },
         {
           "date": "2026-12-24",
           "value": 2.1265,
@@ -664,19 +618,19 @@
           "accumulated": 2.1123
         },
         {
-          "date": "2026-12-22",
-          "value": 2.0971,
-          "accumulated": 2.0971
+          "date": "2025-12-29",
+          "value": 2.0805,
+          "accumulated": 2.0805
         },
         {
-          "date": "2026-12-21",
-          "value": 2.1057,
-          "accumulated": 2.1057
+          "date": "2025-12-26",
+          "value": 2.0878,
+          "accumulated": 2.0878
         },
         {
-          "date": "2026-12-18",
-          "value": 2.0944,
-          "accumulated": 2.0944
+          "date": "2025-12-25",
+          "value": 2.0889,
+          "accumulated": 2.0889
         },
         {
           "date": "2025-12-24",
@@ -717,47 +671,30 @@
           "date": "2025-12-15",
           "value": 2.0653,
           "accumulated": 2.0653
-        },
-        {
-          "date": "2025-12-12",
-          "value": 2.0672,
-          "accumulated": 2.0672
-        },
-        {
-          "date": "2025-12-11",
-          "value": 2.0885,
-          "accumulated": 2.0885
-        },
-        {
-          "date": "2025-12-10",
-          "value": 2.0857,
-          "accumulated": 2.0857
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:27.288Z",
+      "navCheckedAt": "2026-12-31T07:04:32.494Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=007722&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=007722&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:04.432Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=007722&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "008401": {
       "code": "008401",
       "name": "大成标普500等权重指数(QDII)C人民币",
       "status": "unverified",
       "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:04.433Z"
+      "lastAttemptAt": "2026-12-31T07:04:27.580Z"
     },
     "008971": {
       "code": "008971",
       "name": "大成纳斯达克100ETF联接(QDII)C",
       "status": "unverified",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:04.434Z"
+      "error": "概要未找到对应份额代码",
+      "lastAttemptAt": "2026-12-31T07:04:27.580Z"
     },
     "012752": {
       "code": "012752",
       "name": "建信纳斯达克100指数(QDII)C人民币",
-      "checkedAt": "2026-12-30T07:00:04.434Z",
+      "checkedAt": "2026-12-31T07:04:27.581Z",
       "documentDate": "2026-08-04",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202608041827607629_1.pdf",
       "title": "建信纳斯达克100指数型证券投资基金(QDII)(C类份额人民币)基金产品资料概要更新",
@@ -769,45 +706,225 @@
       "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navDistributionChanged": false,
+      "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
+      "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 3.1205,
+          "accumulated": 3.1205
+        },
+        {
+          "date": "2026-12-28",
+          "value": 3.1384,
+          "accumulated": 3.1384
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3.1462,
+          "accumulated": 3.1462
+        },
+        {
+          "date": "2026-12-23",
+          "value": 3.1355,
+          "accumulated": 3.1355
+        },
+        {
+          "date": "2026-12-22",
+          "value": 3.1085,
+          "accumulated": 3.1085
+        },
+        {
+          "date": "2025-12-29",
+          "value": 3.0418,
+          "accumulated": 3.0418
+        },
+        {
+          "date": "2025-12-26",
+          "value": 3.0556,
+          "accumulated": 3.0556
+        },
+        {
+          "date": "2025-12-24",
+          "value": 3.0606,
+          "accumulated": 3.0606
+        },
+        {
+          "date": "2025-12-23",
+          "value": 3.0556,
+          "accumulated": 3.0556
+        },
+        {
+          "date": "2025-12-22",
+          "value": 3.041,
+          "accumulated": 3.041
+        },
+        {
+          "date": "2025-12-19",
+          "value": 3.0283,
+          "accumulated": 3.0283
+        },
+        {
+          "date": "2025-12-18",
+          "value": 2.9944,
+          "accumulated": 2.9944
+        },
+        {
+          "date": "2025-12-17",
+          "value": 2.9541,
+          "accumulated": 2.9541
+        },
+        {
+          "date": "2025-12-16",
+          "value": 3.007,
+          "accumulated": 3.007
+        },
+        {
+          "date": "2025-12-15",
+          "value": 3.0011,
+          "accumulated": 3.0011
+        }
+      ],
+      "navCheckedAt": "2026-12-31T07:04:29.400Z",
+      "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012752&pageIndex=1&pageSize=20",
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012752&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "012860": {
       "code": "012860",
       "name": "易方达标普500指数人民币C",
-      "checkedAt": "2026-12-29T07:33:34.335Z",
-      "documentDate": "2026-11-18",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611181831805230_1.pdf",
+      "checkedAt": "2026-12-31T07:04:33.460Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833424173_1.pdf",
       "title": "易方达标普500指数证券投资基金(LOF)(易方达标普500指数(QDII-LOF)C(人民币份额))基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=012860&pageIndex=1&pageSize=100&type=0",
-      "operatingPct": 1.37,
+      "operatingPct": 1.22,
       "managementPct": 0.8,
       "custodyPct": 0.2,
-      "salesPct": 0.35,
-      "status": "unverified",
-      "warning": "有晚于概要的费率公告，暂不排名",
-      "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:06.913Z"
-    },
-    "012870": {
-      "code": "012870",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)",
-      "checkedAt": "2026-12-28T07:13:27.289Z",
-      "documentDate": "2026-10-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202610301831197725_1.pdf",
-      "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)(易方达纳斯达克100ETF联接(QDII-LOF)C(人民币份额))基金产品资料概要更新",
-      "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=012870&pageIndex=1&pageSize=100&type=0",
-      "operatingPct": 0.91,
-      "managementPct": 0.5,
-      "custodyPct": 0.1,
-      "salesPct": 0.3,
-      "status": "unverified",
+      "salesPct": 0.2,
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.9536,
+          "accumulated": 2.9536
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.9639,
+          "accumulated": 2.9639
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.9682,
+          "accumulated": 2.9682
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.9697,
+          "accumulated": 2.9697
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2.9514,
+          "accumulated": 2.9514
+        },
+        {
+          "date": "2025-12-29",
+          "value": 2.8995,
+          "accumulated": 2.8995
+        },
+        {
+          "date": "2025-12-26",
+          "value": 2.9102,
+          "accumulated": 2.9102
+        },
+        {
+          "date": "2025-12-25",
+          "value": 2.9122,
+          "accumulated": 2.9122
+        },
+        {
+          "date": "2025-12-24",
+          "value": 2.9152,
+          "accumulated": 2.9152
+        },
+        {
+          "date": "2025-12-23",
+          "value": 2.9083,
+          "accumulated": 2.9083
+        },
+        {
+          "date": "2025-12-22",
+          "value": 2.8977,
+          "accumulated": 2.8977
+        },
+        {
+          "date": "2025-12-19",
+          "value": 2.8797,
+          "accumulated": 2.8797
+        },
+        {
+          "date": "2025-12-18",
+          "value": 2.8572,
+          "accumulated": 2.8572
+        },
+        {
+          "date": "2025-12-17",
+          "value": 2.8357,
+          "accumulated": 2.8357
+        },
+        {
+          "date": "2025-12-16",
+          "value": 2.8682,
+          "accumulated": 2.8682
+        },
+        {
+          "date": "2025-12-15",
+          "value": 2.8769,
+          "accumulated": 2.8769
+        }
+      ],
+      "navCheckedAt": "2026-12-31T07:04:35.178Z",
+      "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012860&pageIndex=1&pageSize=20",
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012860&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
+    },
+    "012870": {
+      "code": "012870",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)",
+      "checkedAt": "2026-12-31T07:04:33.460Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833424288_1.pdf",
+      "title": "易方达纳斯达克100交易型开放式指数证券投资基金联接基金(LOF)(易方达纳斯达克100ETF联接(QDII-LOF)C(人民币份额))基金产品资料概要更新",
+      "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=012870&pageIndex=1&pageSize=100&type=0",
+      "operatingPct": 0.81,
+      "managementPct": 0.5,
+      "custodyPct": 0.1,
+      "salesPct": 0.2,
+      "status": "available",
+      "warning": null,
+      "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
+      "navDistributionChanged": false,
+      "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
+      "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 4.0919,
+          "accumulated": 4.0919
+        },
+        {
+          "date": "2026-12-28",
+          "value": 4.1164,
+          "accumulated": 4.1164
+        },
+        {
+          "date": "2026-12-25",
+          "value": 4.1265,
+          "accumulated": 4.1265
+        },
         {
           "date": "2026-12-24",
           "value": 4.1281,
@@ -819,19 +936,19 @@
           "accumulated": 4.1113
         },
         {
-          "date": "2026-12-22",
-          "value": 4.0631,
-          "accumulated": 4.0631
+          "date": "2025-12-29",
+          "value": 3.936,
+          "accumulated": 3.936
         },
         {
-          "date": "2026-12-21",
-          "value": 4.1161,
-          "accumulated": 4.1161
+          "date": "2025-12-26",
+          "value": 3.9549,
+          "accumulated": 3.9549
         },
         {
-          "date": "2026-12-18",
-          "value": 4.1042,
-          "accumulated": 4.1042
+          "date": "2025-12-25",
+          "value": 3.9585,
+          "accumulated": 3.9585
         },
         {
           "date": "2025-12-24",
@@ -872,35 +989,18 @@
           "date": "2025-12-15",
           "value": 3.8876,
           "accumulated": 3.8876
-        },
-        {
-          "date": "2025-12-12",
-          "value": 3.9055,
-          "accumulated": 3.9055
-        },
-        {
-          "date": "2025-12-11",
-          "value": 3.9802,
-          "accumulated": 3.9802
-        },
-        {
-          "date": "2025-12-10",
-          "value": 3.9968,
-          "accumulated": 3.9968
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:28.725Z",
+      "navCheckedAt": "2026-12-31T07:04:34.820Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012870&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012870&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:06.914Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=012870&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "014978": {
       "code": "014978",
       "name": "华安纳斯达克100ETF联接(QDII)C",
       "status": "unverified",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:06.915Z"
+      "error": "概要未找到对应份额代码",
+      "lastAttemptAt": "2026-12-31T07:04:33.461Z"
     },
     "015299": {
       "code": "015299",
@@ -914,53 +1014,75 @@
       "managementPct": 0.6,
       "custodyPct": 0.2,
       "salesPct": null,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navError": "fetch failed",
+      "error": "fetch failed",
+      "lastAttemptAt": "2026-12-31T07:04:33.461Z"
     },
     "015300": {
       "code": "015300",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)C",
-      "checkedAt": "2026-12-28T07:13:28.855Z",
-      "documentDate": "2026-05-29",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202605291822989522_1.pdf",
-      "title": "华夏纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏纳斯达克100ETF发起式联接(QDII)C)基金产品资料概要更新(2026-05-29)",
+      "checkedAt": "2026-12-31T07:04:35.178Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833441743_1.pdf",
+      "title": "华夏纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏纳斯达克100ETF发起式联接(QDII)C)基金产品资料概要更新(2026-12-31)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=015300&pageIndex=1&pageSize=100&type=0",
-      "operatingPct": 1.14,
+      "operatingPct": 1.04,
       "managementPct": 0.6,
       "custodyPct": 0.2,
-      "salesPct": 0.3,
-      "status": "unverified",
+      "salesPct": 0.2,
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
         {
+          "date": "2026-12-30",
+          "value": 1.8666,
+          "accumulated": 1.8666
+        },
+        {
+          "date": "2026-12-29",
+          "value": 1.8812,
+          "accumulated": 1.8812
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.8948,
+          "accumulated": 1.8948
+        },
+        {
+          "date": "2026-12-25",
+          "value": 1.9,
+          "accumulated": 1.9
+        },
+        {
           "date": "2026-12-24",
           "value": 1.8995,
           "accumulated": 1.8995
         },
         {
-          "date": "2026-12-23",
-          "value": 1.8967,
-          "accumulated": 1.8967
+          "date": "2025-12-30",
+          "value": 1.7961,
+          "accumulated": 1.7961
         },
         {
-          "date": "2026-12-22",
-          "value": 1.8761,
-          "accumulated": 1.8761
+          "date": "2025-12-29",
+          "value": 1.8047,
+          "accumulated": 1.8047
         },
         {
-          "date": "2026-12-21",
-          "value": 1.8994,
-          "accumulated": 1.8994
+          "date": "2025-12-26",
+          "value": 1.8129,
+          "accumulated": 1.8129
         },
         {
-          "date": "2026-12-18",
-          "value": 1.8936,
-          "accumulated": 1.8936
+          "date": "2025-12-25",
+          "value": 1.8132,
+          "accumulated": 1.8132
         },
         {
           "date": "2025-12-24",
@@ -996,38 +1118,16 @@
           "date": "2025-12-16",
           "value": 1.7863,
           "accumulated": 1.7863
-        },
-        {
-          "date": "2025-12-15",
-          "value": 1.7836,
-          "accumulated": 1.7836
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.7941,
-          "accumulated": 1.7941
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.8281,
-          "accumulated": 1.8281
-        },
-        {
-          "date": "2025-12-10",
-          "value": 1.8351,
-          "accumulated": 1.8351
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:30.793Z",
+      "navCheckedAt": "2026-12-31T07:04:36.535Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=015300&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=015300&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:08.459Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=015300&pageIndex=1&pageSize=20&startDate=2025-12-16&endDate=2025-12-30"
     },
     "016055": {
       "code": "016055",
       "name": "博时纳斯达克100ETF发起式联接(QDII)A人民币",
-      "checkedAt": "2026-12-28T07:13:28.855Z",
+      "checkedAt": "2026-12-31T07:04:35.178Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823875567_1.pdf",
       "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(博时纳斯达克100ETF发起式联接(QDII)A美元现汇)基金产品资料概要更新",
@@ -1036,12 +1136,27 @@
       "managementPct": 0.5,
       "custodyPct": 0.15,
       "salesPct": null,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.985,
+          "accumulated": 1.985
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.9969,
+          "accumulated": 1.9969
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.002,
+          "accumulated": 2.002
+        },
         {
           "date": "2026-12-24",
           "value": 2.0031,
@@ -1053,19 +1168,19 @@
           "accumulated": 1.9945
         },
         {
-          "date": "2026-12-22",
-          "value": 1.9711,
-          "accumulated": 1.9711
+          "date": "2025-12-29",
+          "value": 1.8997,
+          "accumulated": 1.8997
         },
         {
-          "date": "2026-12-21",
-          "value": 1.9966,
-          "accumulated": 1.9966
+          "date": "2025-12-26",
+          "value": 1.9088,
+          "accumulated": 1.9088
         },
         {
-          "date": "2026-12-18",
-          "value": 1.9909,
-          "accumulated": 1.9909
+          "date": "2025-12-25",
+          "value": 1.9105,
+          "accumulated": 1.9105
         },
         {
           "date": "2025-12-24",
@@ -1106,28 +1221,11 @@
           "date": "2025-12-15",
           "value": 1.8757,
           "accumulated": 1.8757
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.8843,
-          "accumulated": 1.8843
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.9199,
-          "accumulated": 1.9199
-        },
-        {
-          "date": "2025-12-10",
-          "value": 1.928,
-          "accumulated": 1.928
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:29.944Z",
+      "navCheckedAt": "2026-12-31T07:04:36.254Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016055&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016055&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:08.460Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016055&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "016057": {
       "code": "016057",
@@ -1141,15 +1239,17 @@
       "managementPct": 0.5,
       "custodyPct": 0.15,
       "salesPct": 0.3,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navError": "fetch failed",
+      "error": "fetch failed",
+      "lastAttemptAt": "2026-12-31T07:04:35.178Z"
     },
     "016452": {
       "code": "016452",
       "name": "南方纳斯达克100指数发起(QDII)A",
-      "checkedAt": "2026-12-30T07:00:08.461Z",
+      "checkedAt": "2026-12-31T07:04:35.179Z",
       "documentDate": "2026-12-30",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612301833346775_1.pdf",
       "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(A类份额)基金产品资料概要(2026年12月更新)",
@@ -1161,26 +1261,122 @@
       "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navDistributionChanged": false,
+      "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
+      "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1365,
+          "accumulated": 2.1365
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.1493,
+          "accumulated": 2.1493
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.1547,
+          "accumulated": 2.1547
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.1559,
+          "accumulated": 2.1559
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2.147,
+          "accumulated": 2.147
+        },
+        {
+          "date": "2025-12-29",
+          "value": 2.071,
+          "accumulated": 2.071
+        },
+        {
+          "date": "2025-12-26",
+          "value": 2.081,
+          "accumulated": 2.081
+        },
+        {
+          "date": "2025-12-25",
+          "value": 2.083,
+          "accumulated": 2.083
+        },
+        {
+          "date": "2025-12-24",
+          "value": 2.0853,
+          "accumulated": 2.0853
+        },
+        {
+          "date": "2025-12-23",
+          "value": 2.0817,
+          "accumulated": 2.0817
+        },
+        {
+          "date": "2025-12-22",
+          "value": 2.0729,
+          "accumulated": 2.0729
+        },
+        {
+          "date": "2025-12-19",
+          "value": 2.063,
+          "accumulated": 2.063
+        },
+        {
+          "date": "2025-12-18",
+          "value": 2.0387,
+          "accumulated": 2.0387
+        },
+        {
+          "date": "2025-12-17",
+          "value": 2.0098,
+          "accumulated": 2.0098
+        },
+        {
+          "date": "2025-12-16",
+          "value": 2.0481,
+          "accumulated": 2.0481
+        },
+        {
+          "date": "2025-12-15",
+          "value": 2.0444,
+          "accumulated": 2.0444
+        }
+      ],
+      "navCheckedAt": "2026-12-31T07:04:36.969Z",
+      "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016452&pageIndex=1&pageSize=20",
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016452&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "016453": {
       "code": "016453",
       "name": "南方纳斯达克100指数发起(QDII)C",
-      "checkedAt": "2026-12-29T07:33:37.832Z",
-      "documentDate": "2026-10-21",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202610211830733725_1.pdf",
-      "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(C类份额)基金产品资料概要(更新)",
+      "checkedAt": "2026-12-31T07:04:36.969Z",
+      "documentDate": "2026-12-30",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612301833347448_1.pdf",
+      "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(C类份额)基金产品资料概要(2026年12月更新)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=016453&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.75,
       "managementPct": 0.5,
       "custodyPct": 0.15,
       "salesPct": 0.1,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1263,
+          "accumulated": 2.1263
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.139,
+          "accumulated": 2.139
+        },
         {
           "date": "2026-12-25",
           "value": 2.1444,
@@ -1197,14 +1393,14 @@
           "accumulated": 2.1368
         },
         {
-          "date": "2026-12-22",
-          "value": 2.1111,
-          "accumulated": 2.1111
+          "date": "2025-12-29",
+          "value": 2.063,
+          "accumulated": 2.063
         },
         {
-          "date": "2026-12-21",
-          "value": 2.1392,
-          "accumulated": 2.1392
+          "date": "2025-12-26",
+          "value": 2.073,
+          "accumulated": 2.073
         },
         {
           "date": "2025-12-25",
@@ -1250,28 +1446,16 @@
           "date": "2025-12-15",
           "value": 2.0366,
           "accumulated": 2.0366
-        },
-        {
-          "date": "2025-12-12",
-          "value": 2.046,
-          "accumulated": 2.046
-        },
-        {
-          "date": "2025-12-11",
-          "value": 2.0852,
-          "accumulated": 2.0852
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:41.138Z",
+      "navCheckedAt": "2026-12-31T07:04:40.361Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016453&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016453&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:18.653Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016453&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "016532": {
       "code": "016532",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)A人民币",
-      "checkedAt": "2026-12-28T07:13:30.794Z",
+      "checkedAt": "2026-12-31T07:04:36.970Z",
       "documentDate": "2026-12-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612261833161843_1.pdf",
       "title": "嘉实纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(A类人民币份额)基金产品资料概要更新(2026年12月26日)",
@@ -1280,12 +1464,27 @@
       "managementPct": 0.5,
       "custodyPct": 0.1,
       "salesPct": null,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.0411,
+          "accumulated": 2.0411
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.0533,
+          "accumulated": 2.0533
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.0586,
+          "accumulated": 2.0586
+        },
         {
           "date": "2026-12-24",
           "value": 2.0581,
@@ -1297,19 +1496,19 @@
           "accumulated": 2.0498
         },
         {
-          "date": "2026-12-22",
-          "value": 2.0249,
-          "accumulated": 2.0249
+          "date": "2025-12-29",
+          "value": 1.9447,
+          "accumulated": 1.9447
         },
         {
-          "date": "2026-12-21",
-          "value": 2.0502,
-          "accumulated": 2.0502
+          "date": "2025-12-26",
+          "value": 1.9541,
+          "accumulated": 1.9541
         },
         {
-          "date": "2026-12-18",
-          "value": 2.0442,
-          "accumulated": 2.0442
+          "date": "2025-12-25",
+          "value": 1.9562,
+          "accumulated": 1.9562
         },
         {
           "date": "2025-12-24",
@@ -1350,33 +1549,16 @@
           "date": "2025-12-15",
           "value": 1.9225,
           "accumulated": 1.9225
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.9314,
-          "accumulated": 1.9314
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.9682,
-          "accumulated": 1.9682
-        },
-        {
-          "date": "2025-12-10",
-          "value": 1.9764,
-          "accumulated": 1.9764
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:31.876Z",
+      "navCheckedAt": "2026-12-31T07:04:38.005Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016532&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016532&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:18.654Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016532&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "016533": {
       "code": "016533",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币",
-      "checkedAt": "2026-12-28T07:13:30.794Z",
+      "checkedAt": "2026-12-31T07:04:36.970Z",
       "documentDate": "2026-12-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612261833161841_1.pdf",
       "title": "嘉实纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(C类人民币份额)基金产品资料概要更新(2026年12月26日)",
@@ -1385,12 +1567,27 @@
       "managementPct": 0.5,
       "custodyPct": 0.1,
       "salesPct": null,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.0163,
+          "accumulated": 2.0163
+        },
+        {
+          "date": "2026-12-28",
+          "value": 2.0284,
+          "accumulated": 2.0284
+        },
+        {
+          "date": "2026-12-25",
+          "value": 2.0336,
+          "accumulated": 2.0336
+        },
         {
           "date": "2026-12-24",
           "value": 2.0332,
@@ -1402,19 +1599,19 @@
           "accumulated": 2.025
         },
         {
-          "date": "2026-12-22",
-          "value": 2.0004,
-          "accumulated": 2.0004
+          "date": "2025-12-29",
+          "value": 1.9259,
+          "accumulated": 1.9259
         },
         {
-          "date": "2026-12-21",
-          "value": 2.0255,
-          "accumulated": 2.0255
+          "date": "2025-12-26",
+          "value": 1.9352,
+          "accumulated": 1.9352
         },
         {
-          "date": "2026-12-18",
-          "value": 2.0196,
-          "accumulated": 2.0196
+          "date": "2025-12-25",
+          "value": 1.9372,
+          "accumulated": 1.9372
         },
         {
           "date": "2025-12-24",
@@ -1455,28 +1652,11 @@
           "date": "2025-12-15",
           "value": 1.904,
           "accumulated": 1.904
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.9129,
-          "accumulated": 1.9129
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.9493,
-          "accumulated": 1.9493
-        },
-        {
-          "date": "2025-12-10",
-          "value": 1.9575,
-          "accumulated": 1.9575
         }
       ],
-      "navCheckedAt": "2026-12-28T07:13:31.649Z",
+      "navCheckedAt": "2026-12-31T07:04:38.071Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016533&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016533&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:18.655Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=016533&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "017028": {
       "code": "017028",
@@ -1581,12 +1761,12 @@
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017028&pageIndex=1&pageSize=20",
       "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017028&pageIndex=1&pageSize=20&startDate=2025-12-10&endDate=2025-12-24",
       "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:18.655Z"
+      "lastAttemptAt": "2026-12-31T07:04:36.970Z"
     },
     "017030": {
       "code": "017030",
       "name": "国泰标普500ETF发起联接(QDII)C人民币",
-      "checkedAt": "2026-12-29T07:33:41.138Z",
+      "checkedAt": "2026-12-31T07:04:40.361Z",
       "documentDate": "2026-09-21",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202609211829696240_1.pdf",
       "title": "国泰标普500交易型开放式指数证券投资基金发起式联接基金(QDII)(国泰标普500ETF发起联接(QDII)C人民币)产品资料概要更新",
@@ -1595,12 +1775,22 @@
       "managementPct": 0.6,
       "custodyPct": 0.15,
       "salesPct": 0.3,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.6324,
+          "accumulated": 1.6324
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.638,
+          "accumulated": 1.638
+        },
         {
           "date": "2026-12-25",
           "value": 1.6402,
@@ -1617,14 +1807,14 @@
           "accumulated": 1.6309
         },
         {
-          "date": "2026-12-22",
-          "value": 1.6178,
-          "accumulated": 1.6178
+          "date": "2025-12-29",
+          "value": 1.579,
+          "accumulated": 1.579
         },
         {
-          "date": "2026-12-21",
-          "value": 1.6248,
-          "accumulated": 1.6248
+          "date": "2025-12-26",
+          "value": 1.5847,
+          "accumulated": 1.5847
         },
         {
           "date": "2025-12-25",
@@ -1670,35 +1860,23 @@
           "date": "2025-12-15",
           "value": 1.565,
           "accumulated": 1.565
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.5669,
-          "accumulated": 1.5669
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.584,
-          "accumulated": 1.584
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:42.269Z",
+      "navCheckedAt": "2026-12-31T07:04:41.440Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017030&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017030&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:18.908Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=017030&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "017641": {
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
       "status": "unverified",
       "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:18.908Z"
+      "lastAttemptAt": "2026-12-31T07:04:40.362Z"
     },
     "018043": {
       "code": "018043",
       "name": "天弘纳斯达克100指数发起(QDII)A",
-      "checkedAt": "2026-12-30T07:00:18.909Z",
+      "checkedAt": "2026-12-31T07:04:40.362Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823874113_1.pdf",
       "title": "天弘纳斯达克100指数型发起式证券投资基金(QDII)(A类份额)基金产品资料概要(更新)",
@@ -1713,6 +1891,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.9027,
+          "accumulated": 1.9027
+        },
         {
           "date": "2026-12-28",
           "value": 1.9141,
@@ -1734,9 +1917,9 @@
           "accumulated": 1.9121
         },
         {
-          "date": "2026-12-22",
-          "value": 1.8896,
-          "accumulated": 1.8896
+          "date": "2025-12-29",
+          "value": 1.8386,
+          "accumulated": 1.8386
         },
         {
           "date": "2025-12-26",
@@ -1789,9 +1972,9 @@
           "accumulated": 1.8155
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:23.419Z",
+      "navCheckedAt": "2026-12-31T07:04:41.629Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018043&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018043&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018043&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "018044": {
       "code": "018044",
@@ -1805,29 +1988,41 @@
       "managementPct": 0.5,
       "custodyPct": 0.1,
       "salesPct": 0.2,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navError": "fetch failed",
+      "error": "fetch failed",
+      "lastAttemptAt": "2026-12-31T07:04:40.362Z"
     },
     "018064": {
       "code": "018064",
       "name": "华夏标普500ETF发起式联接(QDII)A(人民币)",
-      "checkedAt": "2026-12-29T07:33:43.778Z",
-      "documentDate": "2026-05-29",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202605291822988998_1.pdf",
-      "title": "华夏标普500交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏标普500ETF发起式联接(QDII)A(人民币))基金产品资料概要更新(2026-05-29)",
+      "checkedAt": "2026-12-31T07:04:41.629Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833437952_1.pdf",
+      "title": "华夏标普500交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏标普500ETF发起式联接(QDII)A(人民币))基金产品资料概要更新(2026-12-31)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=018064&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.79,
       "managementPct": 0.6,
       "custodyPct": 0.15,
       "salesPct": null,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.6386,
+          "accumulated": 1.6386
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.6464,
+          "accumulated": 1.6464
+        },
         {
           "date": "2026-12-25",
           "value": 1.6489,
@@ -1844,14 +2039,14 @@
           "accumulated": 1.6424
         },
         {
-          "date": "2026-12-22",
-          "value": 1.6307,
-          "accumulated": 1.6307
+          "date": "2025-12-29",
+          "value": 1.5906,
+          "accumulated": 1.5906
         },
         {
-          "date": "2026-12-21",
-          "value": 1.6369,
-          "accumulated": 1.6369
+          "date": "2025-12-26",
+          "value": 1.596,
+          "accumulated": 1.596
         },
         {
           "date": "2025-12-25",
@@ -1897,42 +2092,40 @@
           "date": "2025-12-15",
           "value": 1.579,
           "accumulated": 1.579
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.5827,
-          "accumulated": 1.5827
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.6,
-          "accumulated": 1.6
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:45.633Z",
+      "navCheckedAt": "2026-12-31T07:04:42.993Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018064&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018064&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:23.419Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018064&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "018065": {
       "code": "018065",
       "name": "华夏标普500ETF发起式联接(QDII)C",
-      "checkedAt": "2026-12-29T07:33:43.778Z",
-      "documentDate": "2026-05-29",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202605291822990169_1.pdf",
-      "title": "华夏标普500交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏标普500ETF发起式联接(QDII)C)基金产品资料概要更新(2026-05-29)",
+      "checkedAt": "2026-12-31T07:04:41.629Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833437951_1.pdf",
+      "title": "华夏标普500交易型开放式指数证券投资基金发起式联接基金(QDII)(华夏标普500ETF发起式联接(QDII)C)基金产品资料概要更新(2026-12-31)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=018065&pageIndex=1&pageSize=100&type=0",
-      "operatingPct": 1.09,
+      "operatingPct": 0.99,
       "managementPct": 0.6,
       "custodyPct": 0.15,
-      "salesPct": 0.3,
-      "status": "unverified",
+      "salesPct": 0.2,
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.6208,
+          "accumulated": 1.6208
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.6285,
+          "accumulated": 1.6285
+        },
         {
           "date": "2026-12-25",
           "value": 1.6311,
@@ -1949,14 +2142,14 @@
           "accumulated": 1.6247
         },
         {
-          "date": "2026-12-22",
-          "value": 1.6131,
-          "accumulated": 1.6131
+          "date": "2025-12-29",
+          "value": 1.5781,
+          "accumulated": 1.5781
         },
         {
-          "date": "2026-12-21",
-          "value": 1.6193,
-          "accumulated": 1.6193
+          "date": "2025-12-26",
+          "value": 1.5834,
+          "accumulated": 1.5834
         },
         {
           "date": "2025-12-25",
@@ -2002,28 +2195,16 @@
           "date": "2025-12-15",
           "value": 1.5667,
           "accumulated": 1.5667
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.5704,
-          "accumulated": 1.5704
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.5876,
-          "accumulated": 1.5876
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:46.107Z",
+      "navCheckedAt": "2026-12-31T07:04:42.686Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018065&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018065&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:23.420Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018065&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "018738": {
       "code": "018738",
       "name": "博时标普500ETF联接E(人民币)",
-      "checkedAt": "2026-12-29T07:33:43.779Z",
+      "checkedAt": "2026-12-31T07:04:41.629Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823875369_1.pdf",
       "title": "博时标普500交易型开放式指数证券投资基金联接基金(博时标普500ETF联接E(人民币))基金产品资料概要更新",
@@ -2032,12 +2213,22 @@
       "managementPct": 0.6,
       "custodyPct": 0.2,
       "salesPct": 0.1,
-      "status": "unverified",
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 5.3471,
+          "accumulated": 5.3471
+        },
+        {
+          "date": "2026-12-28",
+          "value": 5.366,
+          "accumulated": 5.366
+        },
         {
           "date": "2026-12-25",
           "value": 5.3727,
@@ -2054,14 +2245,14 @@
           "accumulated": 5.3423
         },
         {
-          "date": "2026-12-22",
-          "value": 5.2993,
-          "accumulated": 5.2993
+          "date": "2025-12-29",
+          "value": 5.2209,
+          "accumulated": 5.2209
         },
         {
-          "date": "2026-12-21",
-          "value": 5.3225,
-          "accumulated": 5.3225
+          "date": "2025-12-26",
+          "value": 5.2405,
+          "accumulated": 5.2405
         },
         {
           "date": "2025-12-25",
@@ -2107,23 +2298,11 @@
           "date": "2025-12-15",
           "value": 5.1807,
           "accumulated": 5.1807
-        },
-        {
-          "date": "2025-12-12",
-          "value": 5.1871,
-          "accumulated": 5.1871
-        },
-        {
-          "date": "2025-12-11",
-          "value": 5.2438,
-          "accumulated": 5.2438
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:44.850Z",
+      "navCheckedAt": "2026-12-31T07:04:42.773Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018738&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018738&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:23.420Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018738&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "018966": {
       "code": "018966",
@@ -2137,29 +2316,41 @@
       "managementPct": 0.5,
       "custodyPct": 0.15,
       "salesPct": null,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navError": "fetch failed"
+      "navError": "fetch failed",
+      "error": "fetch failed",
+      "lastAttemptAt": "2026-12-31T07:04:41.629Z"
     },
     "018967": {
       "code": "018967",
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币C",
-      "checkedAt": "2026-12-29T07:33:46.107Z",
-      "documentDate": "2026-08-14",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202608141827963006_1.pdf",
-      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币C类份额更新基金产品资料概要(2026年08月14日更新)",
+      "checkedAt": "2026-12-31T07:04:42.993Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833477379_1.pdf",
+      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币C类份额更新基金产品资料概要(2026年12月31日更新)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=018967&pageIndex=1&pageSize=100&type=0",
-      "operatingPct": 1.06,
+      "operatingPct": 0.86,
       "managementPct": 0.5,
       "custodyPct": 0.15,
-      "salesPct": 0.4,
-      "status": "unverified",
+      "salesPct": 0.2,
+      "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.5016,
+          "accumulated": 1.5016
+        },
+        {
+          "date": "2026-12-28",
+          "value": 1.5104,
+          "accumulated": 1.5104
+        },
         {
           "date": "2026-12-25",
           "value": 1.5143,
@@ -2176,14 +2367,14 @@
           "accumulated": 1.5074
         },
         {
-          "date": "2026-12-22",
-          "value": 1.4897,
-          "accumulated": 1.4897
+          "date": "2025-12-29",
+          "value": 1.4791,
+          "accumulated": 1.4791
         },
         {
-          "date": "2026-12-21",
-          "value": 1.5091,
-          "accumulated": 1.5091
+          "date": "2025-12-26",
+          "value": 1.4861,
+          "accumulated": 1.4861
         },
         {
           "date": "2025-12-25",
@@ -2229,44 +2420,32 @@
           "date": "2025-12-15",
           "value": 1.4607,
           "accumulated": 1.4607
-        },
-        {
-          "date": "2025-12-12",
-          "value": 1.4675,
-          "accumulated": 1.4675
-        },
-        {
-          "date": "2025-12-11",
-          "value": 1.4946,
-          "accumulated": 1.4946
         }
       ],
-      "navCheckedAt": "2026-12-29T07:33:48.713Z",
+      "navCheckedAt": "2026-12-31T07:04:44.627Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018967&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018967&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:24.928Z"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=018967&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "019172": {
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
       "status": "unverified",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:24.929Z"
+      "error": "概要未找到对应份额代码",
+      "lastAttemptAt": "2026-12-31T07:04:42.993Z"
     },
     "019173": {
       "code": "019173",
       "name": "摩根纳斯达克100指数(QDII)人民币C",
       "status": "unverified",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:24.929Z"
+      "error": "概要未找到对应份额代码",
+      "lastAttemptAt": "2026-12-31T07:04:42.993Z"
     },
     "019305": {
       "code": "019305",
       "name": "摩根标普500指数(QDII)人民币C",
       "status": "unverified",
       "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:24.929Z"
+      "lastAttemptAt": "2026-12-31T07:04:42.993Z"
     },
     "019441": {
       "code": "019441",
@@ -2370,8 +2549,8 @@
       "navCheckedAt": "2026-11-29T07:51:13.127Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019441&pageIndex=1&pageSize=20",
       "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019441&pageIndex=1&pageSize=20&startDate=2025-11-12&endDate=2025-11-26",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:25.181Z"
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:44.627Z"
     },
     "019442": {
       "code": "019442",
@@ -2475,8 +2654,8 @@
       "navCheckedAt": "2026-11-29T07:51:13.031Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019442&pageIndex=1&pageSize=20",
       "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019442&pageIndex=1&pageSize=20&startDate=2025-11-12&endDate=2025-11-26",
-      "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:25.182Z"
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:44.627Z"
     },
     "019524": {
       "code": "019524",
@@ -2580,8 +2759,8 @@
       "navCheckedAt": "2026-12-29T07:33:50.384Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019524&pageIndex=1&pageSize=20",
       "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019524&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
-      "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:25.182Z"
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:44.627Z"
     },
     "019525": {
       "code": "019525",
@@ -2686,12 +2865,12 @@
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019525&pageIndex=1&pageSize=20",
       "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019525&pageIndex=1&pageSize=20&startDate=2025-12-11&endDate=2025-12-25",
       "error": "fetch failed",
-      "lastAttemptAt": "2026-12-30T07:00:25.183Z"
+      "lastAttemptAt": "2026-12-31T07:04:44.627Z"
     },
     "019547": {
       "code": "019547",
       "name": "招商纳斯达克100ETF发起式联接(QDII)A",
-      "checkedAt": "2026-12-30T07:00:27.137Z",
+      "checkedAt": "2026-12-31T07:04:45.851Z",
       "documentDate": "2026-11-27",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611271832091562_1.pdf",
       "title": "招商纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(A类份额)基金产品资料概要更新",
@@ -2706,6 +2885,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.4803,
+          "accumulated": 1.4803
+        },
         {
           "date": "2026-12-28",
           "value": 1.4888,
@@ -2727,9 +2911,9 @@
           "accumulated": 1.4874
         },
         {
-          "date": "2026-12-22",
-          "value": 1.4728,
-          "accumulated": 1.4728
+          "date": "2025-12-29",
+          "value": 1.4203,
+          "accumulated": 1.4203
         },
         {
           "date": "2025-12-26",
@@ -2782,14 +2966,14 @@
           "accumulated": 1.4018
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:31.448Z",
+      "navCheckedAt": "2026-12-31T07:04:47.049Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019547&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019547&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019547&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "019548": {
       "code": "019548",
       "name": "招商纳斯达克100ETF发起式联接(QDII)C",
-      "checkedAt": "2026-12-30T07:00:27.138Z",
+      "checkedAt": "2026-12-31T07:04:45.852Z",
       "documentDate": "2026-11-27",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611271832091564_1.pdf",
       "title": "招商纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(C类份额)基金产品资料概要更新",
@@ -2804,6 +2988,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.4624,
+          "accumulated": 1.4624
+        },
         {
           "date": "2026-12-28",
           "value": 1.4707,
@@ -2825,9 +3014,9 @@
           "accumulated": 1.4694
         },
         {
-          "date": "2026-12-22",
-          "value": 1.455,
-          "accumulated": 1.455
+          "date": "2025-12-29",
+          "value": 1.4087,
+          "accumulated": 1.4087
         },
         {
           "date": "2025-12-26",
@@ -2880,14 +3069,14 @@
           "accumulated": 1.3906
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:29.704Z",
+      "navCheckedAt": "2026-12-31T07:04:47.178Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019548&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019548&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019548&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "019736": {
       "code": "019736",
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "checkedAt": "2026-12-30T07:00:27.138Z",
+      "checkedAt": "2026-12-31T07:04:45.852Z",
       "documentDate": "2026-03-21",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202603211820681573_1.pdf",
       "title": "宝盈纳斯达克100指数型发起式证券投资基金(QDII)(宝盈纳斯达克100指数发起(QDII)A人民币份额)基金产品资料概要(更新)",
@@ -2899,93 +3088,12 @@
       "status": "available",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
-      "navDistributionChanged": false,
-      "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
-      "nav": [
-        {
-          "date": "2026-12-28",
-          "value": 1.4032,
-          "accumulated": 1.4032
-        },
-        {
-          "date": "2026-12-25",
-          "value": 1.4067,
-          "accumulated": 1.4067
-        },
-        {
-          "date": "2026-12-24",
-          "value": 1.4074,
-          "accumulated": 1.4074
-        },
-        {
-          "date": "2026-12-23",
-          "value": 1.4017,
-          "accumulated": 1.4017
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.3854,
-          "accumulated": 1.3854
-        },
-        {
-          "date": "2025-12-26",
-          "value": 1.359,
-          "accumulated": 1.359
-        },
-        {
-          "date": "2025-12-25",
-          "value": 1.3603,
-          "accumulated": 1.3603
-        },
-        {
-          "date": "2025-12-24",
-          "value": 1.3618,
-          "accumulated": 1.3618
-        },
-        {
-          "date": "2025-12-23",
-          "value": 1.3594,
-          "accumulated": 1.3594
-        },
-        {
-          "date": "2025-12-22",
-          "value": 1.354,
-          "accumulated": 1.354
-        },
-        {
-          "date": "2025-12-19",
-          "value": 1.3478,
-          "accumulated": 1.3478
-        },
-        {
-          "date": "2025-12-18",
-          "value": 1.3326,
-          "accumulated": 1.3326
-        },
-        {
-          "date": "2025-12-17",
-          "value": 1.3136,
-          "accumulated": 1.3136
-        },
-        {
-          "date": "2025-12-16",
-          "value": 1.3386,
-          "accumulated": 1.3386
-        },
-        {
-          "date": "2025-12-15",
-          "value": 1.3361,
-          "accumulated": 1.3361
-        }
-      ],
-      "navCheckedAt": "2026-12-30T07:00:29.950Z",
-      "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019736&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019736&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navError": "fetch failed"
     },
     "019737": {
       "code": "019737",
       "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "checkedAt": "2026-12-30T07:00:27.139Z",
+      "checkedAt": "2026-12-31T07:04:45.852Z",
       "documentDate": "2026-03-21",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202603211820681570_1.pdf",
       "title": "宝盈纳斯达克100指数型发起式证券投资基金(QDII)(宝盈纳斯达克100指数发起(QDII)C人民币份额)基金产品资料概要(更新)",
@@ -3000,6 +3108,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.384,
+          "accumulated": 1.384
+        },
         {
           "date": "2026-12-28",
           "value": 1.3923,
@@ -3021,9 +3134,9 @@
           "accumulated": 1.3909
         },
         {
-          "date": "2026-12-22",
-          "value": 1.3747,
-          "accumulated": 1.3747
+          "date": "2025-12-29",
+          "value": 1.3453,
+          "accumulated": 1.3453
         },
         {
           "date": "2025-12-26",
@@ -3076,14 +3189,14 @@
           "accumulated": 1.3292
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:29.509Z",
+      "navCheckedAt": "2026-12-31T07:04:46.965Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019737&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019737&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=019737&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "021000": {
       "code": "021000",
       "name": "南方纳斯达克100指数发起(QDII)I",
-      "checkedAt": "2026-12-30T07:00:31.449Z",
+      "checkedAt": "2026-12-31T07:04:47.178Z",
       "documentDate": "2026-12-30",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612301833347433_1.pdf",
       "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(I类份额)基金产品资料概要(2026年12月更新)",
@@ -3098,6 +3211,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1364,
+          "accumulated": 2.1364
+        },
         {
           "date": "2026-12-28",
           "value": 2.1492,
@@ -3119,9 +3237,9 @@
           "accumulated": 2.1469
         },
         {
-          "date": "2026-12-22",
-          "value": 2.1211,
-          "accumulated": 2.1211
+          "date": "2025-12-29",
+          "value": 2.0713,
+          "accumulated": 2.0713
         },
         {
           "date": "2025-12-26",
@@ -3174,17 +3292,17 @@
           "accumulated": 2.0447
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:32.599Z",
+      "navCheckedAt": "2026-12-31T07:04:48.045Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021000&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021000&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021000&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "021773": {
       "code": "021773",
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币E",
-      "checkedAt": "2026-12-30T07:00:31.449Z",
-      "documentDate": "2026-08-14",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202608141827962926_1.pdf",
-      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币E类份额更新基金产品资料概要(2026年08月14日更新)",
+      "checkedAt": "2026-12-31T07:04:47.178Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833460207_1.pdf",
+      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币E类份额更新基金产品资料概要(2026年12月31日更新)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021773&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.76,
       "managementPct": 0.5,
@@ -3196,6 +3314,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.5182,
+          "accumulated": 1.5182
+        },
         {
           "date": "2026-12-28",
           "value": 1.5271,
@@ -3217,9 +3340,9 @@
           "accumulated": 1.524
         },
         {
-          "date": "2026-12-22",
-          "value": 1.5062,
-          "accumulated": 1.5062
+          "date": "2025-12-29",
+          "value": 1.4911,
+          "accumulated": 1.4911
         },
         {
           "date": "2025-12-26",
@@ -3272,16 +3395,16 @@
           "accumulated": 1.4723
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:32.530Z",
+      "navCheckedAt": "2026-12-31T07:04:48.642Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021773&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021773&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021773&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "021778": {
       "code": "021778",
       "name": "广发纳指100ETF联接(QDII)人民币F",
-      "checkedAt": "2026-12-30T07:00:31.449Z",
-      "documentDate": "2026-11-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611301832179224_1.pdf",
+      "checkedAt": "2026-12-31T07:04:47.179Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833435921_1.pdf",
       "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(广发纳指100ETF联接(QDII)人民币F)基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=021778&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 1.18,
@@ -3294,6 +3417,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 7.5305,
+          "accumulated": 7.5305
+        },
         {
           "date": "2026-12-28",
           "value": 7.5782,
@@ -3315,9 +3443,9 @@
           "accumulated": 7.5705
         },
         {
-          "date": "2026-12-22",
-          "value": 7.4773,
-          "accumulated": 7.4773
+          "date": "2025-12-29",
+          "value": 7.3837,
+          "accumulated": 7.3837
         },
         {
           "date": "2025-12-26",
@@ -3370,14 +3498,14 @@
           "accumulated": 7.2815
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:34.180Z",
+      "navCheckedAt": "2026-12-31T07:04:48.776Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021778&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021778&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021778&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "021838": {
       "code": "021838",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
-      "checkedAt": "2026-12-30T07:00:31.449Z",
+      "checkedAt": "2026-12-31T07:04:47.179Z",
       "documentDate": "2026-12-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612261833161840_1.pdf",
       "title": "嘉实纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(I类人民币份额)基金产品资料概要更新(2026年12月26日)",
@@ -3392,6 +3520,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.0223,
+          "accumulated": 2.0223
+        },
         {
           "date": "2026-12-28",
           "value": 2.0344,
@@ -3413,9 +3546,9 @@
           "accumulated": 2.031
         },
         {
-          "date": "2026-12-22",
-          "value": 2.0063,
-          "accumulated": 2.0063
+          "date": "2025-12-29",
+          "value": 1.9289,
+          "accumulated": 1.9289
         },
         {
           "date": "2025-12-26",
@@ -3468,14 +3601,14 @@
           "accumulated": 1.9069
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:32.890Z",
+      "navCheckedAt": "2026-12-31T07:04:49.388Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021838&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021838&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=021838&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "022523": {
       "code": "022523",
       "name": "天弘标普500发起(QDII-FOF)D",
-      "checkedAt": "2026-12-30T07:00:34.180Z",
+      "checkedAt": "2026-12-31T07:04:49.388Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823873877_1.pdf",
       "title": "天弘标普500发起式证券投资基金(QDII-FOF)(D类份额)基金产品资料概要(更新)",
@@ -3490,6 +3623,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1155,
+          "accumulated": 2.1155
+        },
         {
           "date": "2026-12-28",
           "value": 2.1214,
@@ -3511,9 +3649,9 @@
           "accumulated": 2.1117
         },
         {
-          "date": "2026-12-22",
-          "value": 2.0965,
-          "accumulated": 2.0965
+          "date": "2025-12-29",
+          "value": 2.08,
+          "accumulated": 2.08
         },
         {
           "date": "2025-12-26",
@@ -3566,14 +3704,14 @@
           "accumulated": 2.0649
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:36.256Z",
+      "navCheckedAt": "2026-12-31T07:04:50.439Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022523&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022523&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022523&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "022525": {
       "code": "022525",
       "name": "天弘纳斯达克100指数发起(QDII)D",
-      "checkedAt": "2026-12-30T07:00:34.180Z",
+      "checkedAt": "2026-12-31T07:04:49.388Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823874023_1.pdf",
       "title": "天弘纳斯达克100指数型发起式证券投资基金(QDII)(D类份额)基金产品资料概要(更新)",
@@ -3588,6 +3726,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.8814,
+          "accumulated": 1.8814
+        },
         {
           "date": "2026-12-28",
           "value": 1.8926,
@@ -3609,9 +3752,9 @@
           "accumulated": 1.8907
         },
         {
-          "date": "2026-12-22",
-          "value": 1.8685,
-          "accumulated": 1.8685
+          "date": "2025-12-29",
+          "value": 1.8217,
+          "accumulated": 1.8217
         },
         {
           "date": "2025-12-26",
@@ -3664,9 +3807,9 @@
           "accumulated": 1.7989
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:35.953Z",
+      "navCheckedAt": "2026-12-31T07:04:50.518Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022525&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022525&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022525&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "022664": {
       "code": "022664",
@@ -3680,7 +3823,7 @@
       "managementPct": 0.5,
       "custodyPct": 0.15,
       "salesPct": 0.1,
-      "status": "available",
+      "status": "unverified",
       "warning": null,
       "basis": "基金公司产品资料概要（披露镜像）；年化综合运作费率含历史其他费用测算，不含申赎交易费用。联接基金不重复加目标ETF费率。",
       "navDistributionChanged": false,
@@ -3764,12 +3907,14 @@
       ],
       "navCheckedAt": "2026-12-30T07:00:35.253Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022664&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022664&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=022664&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28",
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:49.388Z"
     },
     "023422": {
       "code": "023422",
       "name": "建信纳斯达克100指数(QDII)D人民币",
-      "checkedAt": "2026-12-30T07:00:34.180Z",
+      "checkedAt": "2026-12-31T07:04:49.388Z",
       "documentDate": "2026-08-04",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202608041827607459_1.pdf",
       "title": "建信纳斯达克100指数型证券投资基金(QDII)(D类份额人民币)基金产品资料概要更新",
@@ -3784,6 +3929,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 3.1353,
+          "accumulated": 3.1353
+        },
         {
           "date": "2026-12-28",
           "value": 3.1533,
@@ -3805,9 +3955,9 @@
           "accumulated": 3.1232
         },
         {
-          "date": "2026-12-21",
-          "value": 3.1589,
-          "accumulated": 3.1589
+          "date": "2025-12-29",
+          "value": 3.0561,
+          "accumulated": 3.0561
         },
         {
           "date": "2025-12-26",
@@ -3855,14 +4005,14 @@
           "accumulated": 3.0153
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:35.749Z",
+      "navCheckedAt": "2026-12-31T07:04:51.063Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023422&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023422&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=023422&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "024237": {
       "code": "024237",
       "name": "博时纳斯达克100ETF发起式联接(QDII)I人民币",
-      "checkedAt": "2026-12-30T07:00:36.256Z",
+      "checkedAt": "2026-12-31T07:04:51.063Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823875244_1.pdf",
       "title": "博时纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(博时纳斯达克100ETF发起式联接(QDII)I人民币)基金产品资料概要更新",
@@ -3877,6 +4027,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.9798,
+          "accumulated": 1.9798
+        },
         {
           "date": "2026-12-28",
           "value": 1.9916,
@@ -3898,9 +4053,9 @@
           "accumulated": 1.9893
         },
         {
-          "date": "2026-12-22",
-          "value": 1.966,
-          "accumulated": 1.966
+          "date": "2025-12-29",
+          "value": 1.8975,
+          "accumulated": 1.8975
         },
         {
           "date": "2025-12-26",
@@ -3953,21 +4108,21 @@
           "accumulated": 1.8737
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:37.324Z",
+      "navCheckedAt": "2026-12-31T07:04:52.169Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=024237&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=024237&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=024237&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "030171": {
       "code": "030171",
       "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
       "status": "unverified",
       "error": "没有可比较的综合运作费率",
-      "lastAttemptAt": "2026-12-30T07:00:36.256Z"
+      "lastAttemptAt": "2026-12-31T07:04:51.064Z"
     },
     "030178": {
       "code": "030178",
       "name": "天弘纳斯达克100指数发起(QDII)T",
-      "checkedAt": "2026-12-30T07:00:36.256Z",
+      "checkedAt": "2026-12-31T07:04:51.064Z",
       "documentDate": "2026-12-01",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237146_1.pdf",
       "title": "天弘纳斯达克100指数型发起式证券投资基金(QDII)(T类份额)基金产品资料概要(更新)",
@@ -3982,6 +4137,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.9023,
+          "accumulated": 1.9023
+        },
         {
           "date": "2026-12-28",
           "value": 1.9137,
@@ -4001,24 +4161,19 @@
           "date": "2026-12-23",
           "value": 1.9117,
           "accumulated": 1.9117
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.8893,
-          "accumulated": 1.8893
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:37.098Z",
+      "navCheckedAt": "2026-12-31T07:04:53.030Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030178&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030178&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030178&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "030574": {
       "code": "030574",
       "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
-      "checkedAt": "2026-12-30T07:00:36.256Z",
-      "documentDate": "2026-11-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611301832182173_1.pdf",
-      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币T类份额更新基金产品资料概要(2026年11月30日更新)",
+      "checkedAt": "2026-12-31T07:04:51.064Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833459770_1.pdf",
+      "title": "汇添富纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)人民币T类份额更新基金产品资料概要(2026年12月31日更新)",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=030574&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.66,
       "managementPct": 0.3,
@@ -4030,6 +4185,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 1.5219,
+          "accumulated": 1.5219
+        },
         {
           "date": "2026-12-28",
           "value": 1.5308,
@@ -4049,30 +4209,25 @@
           "date": "2026-12-23",
           "value": 1.5277,
           "accumulated": 1.5277
-        },
-        {
-          "date": "2026-12-22",
-          "value": 1.5098,
-          "accumulated": 1.5098
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:37.409Z",
+      "navCheckedAt": "2026-12-31T07:04:52.521Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030574&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030574&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030574&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "030911": {
       "code": "030911",
       "name": "华安纳斯达克100ETF联接(QDII)T",
       "status": "unverified",
       "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:37.410Z"
+      "lastAttemptAt": "2026-12-31T07:04:53.030Z"
     },
     "030959": {
       "code": "030959",
       "name": "广发纳指100ETF联接(QDII)人民币T",
-      "checkedAt": "2026-12-30T07:00:37.410Z",
-      "documentDate": "2026-11-30",
-      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611301832179362_1.pdf",
+      "checkedAt": "2026-12-31T07:04:53.030Z",
+      "documentDate": "2026-12-31",
+      "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612311833435927_1.pdf",
       "title": "广发纳斯达克100交易型开放式指数证券投资基金联接基金(QDII)(广发纳指100ETF联接(QDII)人民币T)基金产品资料概要更新",
       "indexUrl": "https://api.fund.eastmoney.com/f10/JJGG?fundcode=030959&pageIndex=1&pageSize=100&type=0",
       "operatingPct": 0.86,
@@ -4085,6 +4240,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 7.561,
+          "accumulated": 7.561
+        },
         {
           "date": "2026-12-28",
           "value": 7.609,
@@ -4104,21 +4264,16 @@
           "date": "2026-12-23",
           "value": 7.6012,
           "accumulated": 7.6012
-        },
-        {
-          "date": "2026-12-22",
-          "value": 7.5076,
-          "accumulated": 7.5076
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:39.552Z",
+      "navCheckedAt": "2026-12-31T07:04:53.908Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030959&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030959&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=030959&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "031065": {
       "code": "031065",
       "name": "建信纳斯达克100指数(QDII)T人民币",
-      "checkedAt": "2026-12-30T07:00:37.410Z",
+      "checkedAt": "2026-12-31T07:04:53.030Z",
       "documentDate": "2026-12-02",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612021832280485_1.pdf",
       "title": "建信纳斯达克100指数型证券投资基金(QDII)(T类份额人民币)基金产品资料概要更新",
@@ -4133,6 +4288,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 3.2279,
+          "accumulated": 3.2279
+        },
         {
           "date": "2026-12-28",
           "value": 3.2465,
@@ -4152,28 +4312,23 @@
           "date": "2026-12-22",
           "value": 3.2153,
           "accumulated": 3.2153
-        },
-        {
-          "date": "2026-12-21",
-          "value": 3.2521,
-          "accumulated": 3.2521
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:38.676Z",
+      "navCheckedAt": "2026-12-31T07:04:54.314Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031065&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031065&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031065&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "031256": {
       "code": "031256",
       "name": "万家纳斯达克100指数发起式(QDII)T",
       "status": "unverified",
-      "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:37.410Z"
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:53.031Z"
     },
     "031530": {
       "code": "031530",
       "name": "天弘标普500发起(QDII-FOF)T",
-      "checkedAt": "2026-12-30T07:00:39.552Z",
+      "checkedAt": "2026-12-31T07:04:54.314Z",
       "documentDate": "2026-12-01",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612011832237153_1.pdf",
       "title": "天弘标普500发起式证券投资基金(QDII-FOF)(T类份额)基金产品资料概要(更新)",
@@ -4188,6 +4343,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1578,
+          "accumulated": 2.1578
+        },
         {
           "date": "2026-12-28",
           "value": 2.1639,
@@ -4207,21 +4367,16 @@
           "date": "2026-12-23",
           "value": 2.1538,
           "accumulated": 2.1538
-        },
-        {
-          "date": "2026-12-22",
-          "value": 2.1383,
-          "accumulated": 2.1383
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:41.888Z",
+      "navCheckedAt": "2026-12-31T07:04:56.138Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031530&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031530&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=031530&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "031611": {
       "code": "031611",
       "name": "招商纳斯达克100ETF发起式联接(QDII)T",
-      "checkedAt": "2026-12-30T07:00:39.553Z",
+      "checkedAt": "2026-12-31T07:04:54.314Z",
       "documentDate": "2026-11-30",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202611301832176888_1.pdf",
       "title": "招商纳斯达克100交易型开放式指数证券投资基金发起式联接基金(QDII)(T类份额)基金产品资料概要更新",
@@ -4240,12 +4395,12 @@
       "name": "博时标普500ETF联接T",
       "status": "unverified",
       "error": "没有可比较的综合运作费率",
-      "lastAttemptAt": "2026-12-30T07:00:39.553Z"
+      "lastAttemptAt": "2026-12-31T07:04:54.314Z"
     },
     "032025": {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
-      "checkedAt": "2026-12-30T07:00:39.553Z",
+      "checkedAt": "2026-12-31T07:04:54.314Z",
       "documentDate": "2026-12-30",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202612301833347402_1.pdf",
       "title": "南方纳斯达克100指数发起式证券投资基金(QDII)(T类份额)基金产品资料概要(2026年12月更新)",
@@ -4260,6 +4415,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 2.1367,
+          "accumulated": 2.1367
+        },
         {
           "date": "2026-12-28",
           "value": 2.1495,
@@ -4279,35 +4439,44 @@
           "date": "2026-12-23",
           "value": 2.1472,
           "accumulated": 2.1472
-        },
-        {
-          "date": "2026-12-22",
-          "value": 2.1213,
-          "accumulated": 2.1213
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:40.824Z",
+      "navCheckedAt": "2026-12-31T07:04:55.111Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=032025&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=032025&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=032025&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "032048": {
       "code": "032048",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
       "status": "unverified",
-      "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:41.888Z"
+      "error": "没有可比较的综合运作费率",
+      "lastAttemptAt": "2026-12-31T07:04:56.139Z"
+    },
+    "033391": {
+      "code": "033391",
+      "name": "大成纳斯达克100ETF联接(QDII)T",
+      "status": "unverified",
+      "error": "最新公告索引内没有产品资料概要",
+      "lastAttemptAt": "2026-12-31T07:04:56.139Z"
+    },
+    "033396": {
+      "code": "033396",
+      "name": "大成标普500等权重指数(QDII)T人民币",
+      "status": "unverified",
+      "error": "最新公告索引内没有产品资料概要",
+      "lastAttemptAt": "2026-12-31T07:04:56.139Z"
     },
     "040046": {
       "code": "040046",
       "name": "华安纳斯达克100ETF联接(QDII)A",
       "status": "unverified",
       "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:41.888Z"
+      "lastAttemptAt": "2026-12-31T07:04:56.139Z"
     },
     "050025": {
       "code": "050025",
       "name": "博时标普500ETF联接A",
-      "checkedAt": "2026-12-30T07:00:41.888Z",
+      "checkedAt": "2026-12-31T07:04:57.150Z",
       "documentDate": "2026-06-26",
       "sourceUrl": "https://pdf.dfcfw.com/pdf/H2_AN202606261823875186_1.pdf",
       "title": "博时标普500交易型开放式指数证券投资基金联接基金(博时标普500ETF联接A(人民币))基金产品资料概要更新",
@@ -4322,6 +4491,11 @@
       "navDistributionChanged": false,
       "navBasis": "同日期单位净值涨幅（非复权）；不等于含分红总回报，不参与推荐排名。",
       "nav": [
+        {
+          "date": "2026-12-29",
+          "value": 5.349,
+          "accumulated": 5.408
+        },
         {
           "date": "2026-12-28",
           "value": 5.3679,
@@ -4343,9 +4517,9 @@
           "accumulated": 5.4032
         },
         {
-          "date": "2026-12-22",
-          "value": 5.3011,
-          "accumulated": 5.3601
+          "date": "2025-12-29",
+          "value": 5.2222,
+          "accumulated": 5.2812
         },
         {
           "date": "2025-12-26",
@@ -4398,16 +4572,16 @@
           "accumulated": 5.241
         }
       ],
-      "navCheckedAt": "2026-12-30T07:00:44.147Z",
+      "navCheckedAt": "2026-12-31T07:04:58.191Z",
       "navSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=050025&pageIndex=1&pageSize=20",
-      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=050025&pageIndex=1&pageSize=20&startDate=2025-12-14&endDate=2025-12-28"
+      "navBaselineSourceUrl": "https://api.fund.eastmoney.com/f10/lsjz?fundCode=050025&pageIndex=1&pageSize=20&startDate=2025-12-15&endDate=2025-12-29"
     },
     "096001": {
       "code": "096001",
       "name": "大成标普500等权重指数(QDII)A人民币",
       "status": "unverified",
       "error": "概要未找到对应份额代码",
-      "lastAttemptAt": "2026-12-30T07:00:41.888Z"
+      "lastAttemptAt": "2026-12-31T07:04:57.150Z"
     }
   }
 }
